@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "source_test_records": 80,
+  "unchanged_original_test_records": 60,
+  "external_checkpoints_verified": 20,
+  "external_prediction_scenarios_verified": 240,
+  "exported_mean_sd_cells_recomputed": 285,
+  "prediction_metrics_recomputed": [
+    "accuracy",
+    "macro_f1",
+    "far"
+  ],
+  "matched_reference_fields": [
+    "data_config",
+    "training",
+    "sampling",
+    "scaler",
+    "observations",
+    "train_val_windows",
+    "test_windows",
+    "test_labels_run_uids_window_ends"
+  ],
+  "frozen_sources_match": true,
+  "tables_sha256": "0527372e0b439deee874a59e52ecb2b145f717d1d5efc312043fa8286e879098"
+}

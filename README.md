@@ -1,5 +1,7 @@
 # TEP 鲁棒故障诊断项目
 
+2026-11-29：新增外部模型对比 20/20 次训练及 240 项场景测试完成。论文已纳入 GNN-TAM 与 LGF-MLTG 适配版的五种子结果，并据实修正排名、补充 Accuracy 和训练成本比较。最新版见[外部对比完成版论文](papers/revision_20261129/README.md)（[PDF](papers/revision_20261129/manuscript.pdf) / [Word](papers/revision_20261129/manuscript.docx)）。LGF-MLTG 适配版在 P1 平均鲁棒性上领先，QC-HGT 在 P2 三项 Macro-F1 均值上领先；不作统一 SOTA 声明。以下为历史更新记录。
+
 2026-11-20：补充实验 60/60 个任务已完成，论文两张主表及摘要、分析、结论已按完整测试结果更新。最新版见[实验完成版论文](papers/revision_20261120/README.md)（[PDF](papers/revision_20261120/manuscript.pdf) / [Word](papers/revision_20261120/manuscript.docx)）；下方早期运行记录保留其历史时点。
 
 第二版仓库：[Second-Edition-QG-HGT](https://github.com/wgsdzrclx-ctrl/Second-Edition-QG-HGT)。本版包含累计输入改进与完整修改记录；目前仅通过静态检查，22项新增测试及模型试跑尚未执行，不代表已取得准确率提升。

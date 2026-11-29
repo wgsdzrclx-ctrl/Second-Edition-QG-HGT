@@ -1,0 +1,40 @@
+schema_version: recent_comparison.v1
+output_directory: results/recent_comparison_20261128
+control_directory: artifacts/experiments/recent_comparison_20261128
+protocols: [protocol_1, protocol_2]
+seeds: [0, 1, 2, 3, 4]
+# All sampling, corruption, optimizer, and early-stopping settings are inherited
+# unchanged from the completed C-input experiment. No held-out tuning.
+models:
+  gnn_tam:
+    display_name: GNN-TAM (2024, official-code adaptation)
+    source: https://github.com/AIRI-Institute/gnn-tam
+    revision: ddbe6af03b69677a8bf7084895dbdadeaa22cb57
+    paper: https://doi.org/10.1109/ACCESS.2024.3481331
+    n_hidden: 1024
+    n_gnn: 1
+    gsl_type: directed
+    alpha: 0.1
+    k: null
+    # Upstream adds this to n_nodes unconditionally, so no extra nodes = 0.
+    k_additional: 0
+  lgf_mltg:
+    display_name: LGF-MLTG (2026, paper-based adaptation)
+    paper: https://arxiv.org/html/2604.18765v1
+    implementation_status: independent implementation; not author-verified
+    correlation_threshold: 0.5
+    clusters: 8
+    # Widths, dropout, and auxiliary weight are unspecified in the paper;
+    # these are fixed implementation choices, not recovered author settings.
+    lstm_hidden: 64
+    graph_hidden: 64
+    local_hidden: 32
+    classifier_hidden: 128
+    dropout: 0.0
+    pool_loss_weight: 0.1
+    neighbor_aggregation: unweighted_support_mean_without_self
+    pooling_loss: per_graph_frobenius_div_n_squared_plus_mean_entropy
+    pooling_stages: 1
+disk:
+  minimum_start_free_bytes: 1073741824
+  minimum_running_free_bytes: 536870912
