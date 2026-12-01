@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "source_test_records_verified": 80,
+  "external_prediction_scenarios_verified": 240,
+  "docx_tables_including_relation_table": 8,
+  "html_docx_table_cells_identical": true,
+  "all_table_cells_present_in_pdf": true,
+  "embedded_figures": 4,
+  "pdf_pages": 12,
+  "artifacts": {
+    "manuscript.md": "6d27ab89a331df1d122cec0df4edf37a150775c941044ea394f007df5703a1cc",
+    "manuscript.html": "ed13938b053978555d5eba3a61c8f751c30805535431d2a20cf26984594e1eda",
+    "manuscript.docx": "eaa7faeb44af4eda7cf0434e4754e4258f5653cc988556feb39d3cc5b6092c4d",
+    "manuscript.pdf": "681fc2e791d13ab9a6bf2e5645c5218a1c12699b7103d2a713792945274efe10",
+    "verified_tables.json": "0527372e0b439deee874a59e52ecb2b145f717d1d5efc312043fa8286e879098",
+    "verified_tables.csv": "8da5c61cb15733a9bcac30dfc9aa06a9fcf0669fcbf5a914c36ca470ff25aa09"
+  }
+}

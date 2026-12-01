@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "pdf_pages": 9,
+  "word_preview_pages": 10,
+  "word_preview_table_cells_present": 289,
+  "latex_overfull_boxes": 0,
+  "latex_undefined_references": 0,
+  "visual_review": [
+    "PDF page layout and final column balance",
+    "Word author block and captions",
+    "Word native equations after alignment-token correction"
+  ],
+  "word_preview_is_temporary": true,
+  "standalone_latex_zip_compiles": true,
+  "standalone_pdf_text_matches_delivered_pdf": true
+}

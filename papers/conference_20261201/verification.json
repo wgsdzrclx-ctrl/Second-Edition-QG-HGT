@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "content_basis": "papers/revision_20261129/manuscript.md",
+  "original_snapshot_files_unchanged": 17,
+  "tables_identical_to_review_including_relation_table": 8,
+  "word_table_cells_identical": true,
+  "pdf_table_cells_and_mean_sd_pairs_verified": 289,
+  "table_bold_marks_unchanged": true,
+  "figure_assets_sha256_identical": 4,
+  "editable_word_display_equations": 8,
+  "latex_numbered_equations": 8,
+  "prose_paragraph_anchors_verified": 58,
+  "references_preserved": 12,
+  "pdf_pages": 9,
+  "source_audit_preserved": true,
+  "new_experiments_run": false,
+  "artifacts": {
+    "manuscript.md": "6d8ca21bf3d9adfcc2e8bd36d3d168bbc168cb87ab8bbd9e6aef0901e94a75d7",
+    "manuscript.pdf": "285effa98d13abd8e37c933fcefb891e4159220d398e7a46bc9923d09bf61e35",
+    "manuscript.docx": "ae70b0b522e3e8c44751834d1fc8e9a492d3d9d4c9e1f599208afdfb4e3cb3db",
+    "latex/main.tex": "d7081f78022b2888d3607fc1398e53d7f6d5b0590bea9ea04faa43b9de5ce6ee",
+    "latex/manuscript.tex": "c53612e634a131fbdfed369be320132929ac09f6f6b4df880b38d1f650e398ca"
+  }
+}
