@@ -1,0 +1,19 @@
+{
+  "manuscript.md": "6d27ab89a331df1d122cec0df4edf37a150775c941044ea394f007df5703a1cc",
+  "audit_results.py": "fa2db26aee67914135902aaa5097f1ed4106a8f618393c5a0d85f4b7d7eaf076",
+  "manuscript.docx": "eaa7faeb44af4eda7cf0434e4754e4258f5653cc988556feb39d3cc5b6092c4d",
+  "verified_tables.json": "0527372e0b439deee874a59e52ecb2b145f717d1d5efc312043fa8286e879098",
+  "verification.json": "32195374441cf99b7a691ca9eef4870620f099ab41b8606b563e2b9fb471272d",
+  "external_comparison.png": "8dc2193fcd50ebea4ea4ae2bad362f68d21065331693bce85d7e9d64c4120e5a",
+  "class_validation.png": "31b95ad69b357bd55ab2496740eb5032f12c4b54a43caa76a4eaac6c4d6d4b4b",
+  "manuscript.pdf": "681fc2e791d13ab9a6bf2e5645c5218a1c12699b7103d2a713792945274efe10",
+  "manuscript.html": "ed13938b053978555d5eba3a61c8f751c30805535431d2a20cf26984594e1eda",
+  "verified_tables.csv": "8da5c61cb15733a9bcac30dfc9aa06a9fcf0669fcbf5a914c36ca470ff25aa09",
+  "update_manuscript.py": "16ac85600e11bf830b07eb42ba8c69b4c7d9da3d08349618e9458aa4aa4f6b41",
+  "render_manuscript.py": "804b0ff38b8ba4555f60a219dc7d728b09a6bf74769f186177e92318fc0705fb",
+  "verify_documents.py": "d02bd9ae874bc415770cbb3758a21e6e65f0e07678d78f7fffdb077c96696a72",
+  "README.md": "c4bebfb2bbe11b890b0d7ed68e4acf449afe2081d306c8941033601a58b5e5d7",
+  "test_robustness.png": "958ca49fd6372af909237785c984ed640679572495da15058cdd4fb0632ef334",
+  "independent_audit.json": "2425886036817a74667a69232e302e2844d62cbfa4e82fefdf7ddf369f06b283",
+  "input_validation.png": "e1307d3952e1e5ba98adf65ab636fedeaf80bd8f86f642d57eb3bd7a9017850d"
+}

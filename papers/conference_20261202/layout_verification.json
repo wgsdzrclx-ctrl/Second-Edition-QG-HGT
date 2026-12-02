@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "documents": {
+    "manuscript": {
+      "word_preview_pages": 6,
+      "word_preview_table_cells_verified": 153,
+      "latex_overfull_boxes": 0,
+      "undefined_references": 0,
+      "standalone_pdf_text_matches": true
+    },
+    "supplementary": {
+      "word_preview_pages": 5,
+      "word_preview_table_cells_verified": 160,
+      "latex_overfull_boxes": 0,
+      "undefined_references": 0,
+      "standalone_pdf_text_matches": true
+    }
+  },
+  "visual_checks": [
+    "main PDF pages",
+    "supplement PDF pages",
+    "Word main layout",
+    "Word native equations",
+    "author and affiliation blocks",
+    "figure and table captions"
+  ],
+  "standalone_source_archive_compiled": true,
+  "source_archive_sha256": "a8747534c0272f17b1f445b2a44b10227397e05bd3f3e8b72c191c0128efe9fb"
+}

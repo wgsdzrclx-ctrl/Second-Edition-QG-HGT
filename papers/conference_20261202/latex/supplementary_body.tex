@@ -1,0 +1,138 @@
+\section{Graph and Implementation Details}
+
+This supplement contains implementation and diagnostic details supporting the main paper. All experimental values are taken from the 29 November 2026 review. Moving them out of the main text changes their presentation, not their evaluation status. Reference numbers follow the main paper.
+
+\begin{table*}[!htbp]
+\caption{Fixed process-graph relations. The graph contains 58 nodes and 480 directed edges.}
+\centering
+\fontsize{8.5}{10}\selectfont
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcc@{}}
+\toprule
+\textbf{Relation} & \textbf{Directed endpoints} & \textbf{Reverse handling} \\
+\midrule
+monitors & Sensor \(\rightarrow\) Process Unit & monitored\_by \\
+controls & Actuator \(\rightarrow\) Process Unit & controlled\_by \\
+flows\_to & Process Unit \(\rightarrow\) Process Unit & None \\
+co\_monitors & Sensor \(\rightarrow\) Sensor & Both directions \\
+monitored\_by & Process Unit \(\rightarrow\) Sensor & Reverse of monitors \\
+controlled\_by & Process Unit \(\rightarrow\) Actuator & Reverse of controls \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+The graph mapping is fixed across all input variants. Sensor and Actuator nodes use seven statistics; the associated physical-variable and unit embeddings have dimensions 16 and eight. Process Unit statistics average attached variables. GCN and native HGT use a zero-filled variable-ID slot for unit nodes. The saved scaler is fitted to unique valid, uncorrupted observations covered by selected training windows, including all training classes. B/C/D share this scaler within each seed. IDs encode physical identities, not fault labels, run identifiers, or sample indices.
+
+Variant D adds two causal convolution layers with kernel size three, dilations one and two, and a 32-dimensional output. The shared temporal encoder receives standardized observations, observation masks, and valid adjacent differences. Input A retains the original seven-statistic LayerNorm. B removes it while introducing fixed scaling; C adds identities. Quality-descriptor LayerNorm is retained throughout, and the quality branch operates on physical-unit inputs.
+
+GNN-TAM-adapted uses the official code at commit \nolinkurl{ddbe6af03b69677a8bf7084895dbdadeaa22cb57} (MIT license). It retains directed learned adjacency, one GNN module, hidden width 1024, alpha 0.1, node BatchNorm, min-pooling skip readout, no top-k restriction, and zero additional nodes. The output head and window length follow this benchmark. Shared AdamW and early stopping replace the original optimizer schedule and class weighting.
+
+LGF-MLTG-adapted combines a shared unidirectional LSTM, thresholded Pearson graph, two GraphSAGE layers, soft graph pooling, one post-pooling GraphSAGE layer, and a local/global classifier. The correlation threshold is 0.5, with eight clusters. Fixed choices where the paper is incomplete are LSTM/graph width 64, local MLP width 32, classifier width 128, no dropout, one 52-to-8 pooling stage, and auxiliary pooling weight 0.1. The pooling loss is per-graph Frobenius link error divided by the squared node count plus mean assignment entropy. GraphSAGE averages non-self neighbors using adjacency support; signed Pearson weights remain in coarsening and link reconstruction. Correlations are computed after missing-value filling. This is a paper-based adaptation without author verification.
+
+Both external models receive 52-variable, 30-step windows with the exact QC-HGT training scaler; missing values are filled with standardized zero. They use neither QC quality targets nor the fixed process-unit graph. Their windows, clean-observation fingerprints, scaler parameters, and per-scenario test selections match the corresponding QC-HGT runs. Settings were frozen before testing, without an external-model hyperparameter search. Comparisons consequently concern the specified complete-system configurations.
+
+\section{Evaluation and Reproducibility}
+
+Available training, validation, and test run counts are 8,400, 2,100, and 10,500. Window caps are 5,000/2,000/2,000; the test cap applies independently to each P1 scenario or P2 group. Within each seed, input variants share selected windows, raw observations, source files, and training rules; B/C/D also share fitted scales. Models are initialized and trained independently. Different widths and early stopping mean that equal caps do not enforce equal FLOPs.
+
+P1 averages four strengths within each of noise, random missingness, continuous missingness, drift, and time shift. Missing combines the eight missingness conditions. Average Robustness gives equal weight to the five subtype averages, excludes Clean, and is not the unweighted average of the four displayed degradation columns. Five-seed means and sample standard deviations are calculated after within-seed aggregation. P2 scores each 2,000-window group before seed aggregation. Undefined per-class F1 is zero, and predictions are not pooled across seeds.
+
+The selected clean test set contains 343 Normal windows and 76--87 windows per fault class. Accuracy and Macro-F1 therefore quantify different aspects of performance. FAR is the fraction of truly normal windows assigned any fault by multiclass argmax, rather than an independently calibrated alarm threshold. Validation scores support checkpoint and input selection and are not held-out performance estimates. Future uncertainty analyses should account for dependence between overlapping windows.
+
+The evaluation contains 80 training/testing or existing-checkpoint evaluation tasks: 20 existing A/B/C/D checkpoints tested under P2, 15 new P2 module runs, 20 native-model P1 runs, five P2 native-HGT runs, and 20 external-model runs. The existing five C checkpoints supply the full-model P2 row. The external runs include 240 test-scenario evaluations. An interrupted P2 native-HGT seed 2 was rerun from initialization using the unchanged configuration; seeds 3 and 4 subsequently completed. Saved evidence includes selected windows, configuration/source fingerprints, scalers, best checkpoints, and predictions. The retained audit verified all 80 test records and independently recomputed the external prediction metrics and exported aggregates.
+
+\section{Input-Selection Diagnostics}
+
+\begin{table*}[!htbp]
+\caption{P2 validation results, mean \(\pm\) sample SD. Time includes training and validation.}
+\centering
+\fontsize{8.5}{10}\selectfont
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lp{1.8in}cccc@{}}
+\toprule
+\textbf{Group} & \textbf{Representation} & \textbf{Accuracy} & \textbf{Macro-F1} & \textbf{Parameters} & \shortstack{\textbf{Mean time}\\\textbf{(h)}} \\
+\midrule
+A & Original statistics + input LayerNorm & \shortstack{.4641\\$\pm$ .0201} & \shortstack{.4426\\$\pm$ .0219} & 235,110 & 2.73 \\
+B & Fixed scaling, no input LayerNorm & \shortstack{.7427\\$\pm$ .0093} & \shortstack{.7449\\$\pm$ .0086} & 235,068 & 2.40 \\
+C & B + physical identities & \bfseries \shortstack{.7700\\$\pm$ .0095} & \bfseries \shortstack{.7740\\$\pm$ .0100} & 239,532 & 2.65 \\
+D & C + shared TCN & \shortstack{.7696\\$\pm$ .0185} & \shortstack{.7715\\$\pm$ .0191} & 249,100 & 3.51 \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+B improves on A by 30.23 percentage points in validation Macro-F1; C improves on B by 2.92 points, with positive differences in all five paired seeds. The A\(\rightarrow\)B comparison changes scaling and input LayerNorm jointly. C improves on A by 33.15 points, while seed SD decreases from 2.19 to 1.00 points. Its parameter increase is 1.88\%. Mean time per epoch is approximately 327.8 s for A and 328.5 s for C.
+
+D improves over C for three seeds and decreases for two, giving a mean difference of \(-\)0.25 points. Its mean time per epoch is 464.5 s, about 41.4\% higher than C. Actual epoch counts are A: 30/30/30/30/30; B: 30/23/24/30/24; C: 30/30/25/30/30; and D: 30/16/30/30/30. These validation results motivated selecting C before testing. No test-based reselection was performed.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=4.4in]{figures/input_validation.png}
+\caption{P2 validation Macro-F1 for the four input variants. Dots show seeds; bars and error bars show means and sample SD. These are validation diagnostics.}
+\end{figure*}
+
+C improves mean validation F1 for all 21 classes relative to A. Large changes include IDV7 (2.68\% to 100.00\%), IDV4 (8.84\% to 97.84\%), and IDV5 (24.43\% to 98.55\%). Normal, IDV3, IDV9, and IDV15 remain difficult. These numbers are not substituted for held-out class scores.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/class_validation.png}
+\caption{Mean per-class validation F1 across five seeds for A and C.}
+\end{figure*}
+
+\section{Full Diagnostic and Accuracy Results}
+
+\begin{table*}[!htbp]
+\caption{All P2 test diagnostics, mean \(\pm\) sample SD. Higher Accuracy and lower FAR, ECE, and NLL are better.}
+\centering
+\fontsize{8.5}{10}\selectfont
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccccc@{}}
+\toprule
+\textbf{Model} & \textbf{Test condition} & \textbf{Accuracy} & \textbf{Normal FAR} & \textbf{ECE} & \textbf{NLL} \\
+\midrule
+GNN-TAM-adapted [11] & Clean & \shortstack{0.4743\\$\pm$ 0.0564} & \shortstack{0.8991\\$\pm$ 0.1336} & \shortstack{0.0854\\$\pm$ 0.0197} & \shortstack{1.5892\\$\pm$ 0.1804} \\
+GNN-TAM-adapted [11] & Seen Degradation & \shortstack{0.4710\\$\pm$ 0.0542} & \shortstack{0.8985\\$\pm$ 0.1293} & \shortstack{0.0809\\$\pm$ 0.0217} & \shortstack{1.6220\\$\pm$ 0.1769} \\
+GNN-TAM-adapted [11] & Unseen Combination & \shortstack{0.4671\\$\pm$ 0.0534} & \shortstack{0.9050\\$\pm$ 0.1233} & \shortstack{0.0824\\$\pm$ 0.0177} & \shortstack{1.6224\\$\pm$ 0.1717} \\
+LGF-MLTG-adapted [12] & Clean & \shortstack{0.7007\\$\pm$ 0.0206} & \shortstack{0.7720\\$\pm$ 0.1141} & \shortstack{0.0562\\$\pm$ 0.0191} & \shortstack{0.8490\\$\pm$ 0.0418} \\
+LGF-MLTG-adapted [12] & Seen Degradation & \shortstack{0.6954\\$\pm$ 0.0250} & \shortstack{0.7825\\$\pm$ 0.1213} & \shortstack{0.0633\\$\pm$ 0.0187} & \shortstack{0.8802\\$\pm$ 0.0425} \\
+LGF-MLTG-adapted [12] & Unseen Combination & \shortstack{0.6925\\$\pm$ 0.0234} & \shortstack{0.7977\\$\pm$ 0.1115} & \shortstack{0.0644\\$\pm$ 0.0208} & \shortstack{0.8826\\$\pm$ 0.0449} \\
+Full QC-HGT (C input) & Clean & \shortstack{0.7144\\$\pm$ 0.0171} & \shortstack{0.7528\\$\pm$ 0.0955} & \shortstack{0.0274\\$\pm$ 0.0066} & \shortstack{0.7147\\$\pm$ 0.0199} \\
+Full QC-HGT (C input) & Seen Degradation & \shortstack{0.7094\\$\pm$ 0.0180} & \shortstack{0.7609\\$\pm$ 0.0891} & \shortstack{0.0251\\$\pm$ 0.0064} & \shortstack{0.7322\\$\pm$ 0.0272} \\
+Full QC-HGT (C input) & Unseen Combination & \shortstack{0.7097\\$\pm$ 0.0142} & \shortstack{0.7673\\$\pm$ 0.0720} & \shortstack{0.0249\\$\pm$ 0.0057} & \shortstack{0.7301\\$\pm$ 0.0222} \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+QC-HGT's clean Accuracy is 71.44\%, whereas its clean Macro-F1 is 78.04\%. On unseen combinations, its Accuracy is 70.97\% and FAR is 76.73\%, compared with 69.25\% and 79.77\% for adapted LGF-MLTG. High false-alarm rates remain a practical limitation despite better class discrimination and lower calibration metrics.
+
+Mean predicted sensor reliability is 0.9936, 0.9931, and 0.9930 on P2 Clean, Seen Degradation, and Unseen Combination. These averages include unaffected sensors and do not establish selective damage identification. An affected-versus-unaffected analysis remains outstanding. The learned consistency score is a compatibility signal, not a causal effect or a sensor-health measurement.
+
+\begin{table*}[!htbp]
+\caption{P1 held-out Accuracy, mean \(\pm\) sample SD. Aggregation follows main-paper Table I; bold marks the highest displayed mean.}
+\centering
+\fontsize{8.5}{10}\selectfont
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccccc@{}}
+\toprule
+\textbf{Model} & \textbf{Clean} & \textbf{Noise} & \textbf{Missing} & \textbf{Drift} & \shortstack{\textbf{Time}\\\textbf{Shift}} & \shortstack{\textbf{Avg.}\\\textbf{Robustness}} \\
+\midrule
+CNN & \shortstack{0.5357\\$\pm$ 0.0101} & \shortstack{0.5325\\$\pm$ 0.0094} & \shortstack{0.5315\\$\pm$ 0.0066} & \shortstack{0.5287\\$\pm$ 0.0120} & \shortstack{0.5149\\$\pm$ 0.0091} & \shortstack{0.5278\\$\pm$ 0.0083} \\
+GCN + fixed scale/ID & \shortstack{0.6101\\$\pm$ 0.0145} & \shortstack{0.5251\\$\pm$ 0.0062} & \shortstack{0.6106\\$\pm$ 0.0135} & \shortstack{0.5700\\$\pm$ 0.0135} & \shortstack{0.6112\\$\pm$ 0.0132} & \shortstack{0.5855\\$\pm$ 0.0118} \\
+Native HGT + fixed scale/ID & \shortstack{0.6784\\$\pm$ 0.0422} & \shortstack{0.5551\\$\pm$ 0.0278} & \shortstack{0.6794\\$\pm$ 0.0420} & \shortstack{0.6451\\$\pm$ 0.0398} & \shortstack{0.6783\\$\pm$ 0.0416} & \shortstack{0.6475\\$\pm$ 0.0383} \\
+GNN-TAM-adapted [11] & \shortstack{0.4345\\$\pm$ 0.0515} & \shortstack{0.3401\\$\pm$ 0.0494} & \shortstack{0.4224\\$\pm$ 0.0538} & \shortstack{0.4123\\$\pm$ 0.0495} & \shortstack{0.4327\\$\pm$ 0.0528} & \shortstack{0.4060\\$\pm$ 0.0516} \\
+LGF-MLTG-adapted [12] & \shortstack{0.6909\\$\pm$ 0.0216} & \bfseries \shortstack{0.6582\\$\pm$ 0.0210} & \shortstack{0.6902\\$\pm$ 0.0239} & \bfseries \shortstack{0.6536\\$\pm$ 0.0201} & \shortstack{0.6895\\$\pm$ 0.0238} & \bfseries \shortstack{0.6764\\$\pm$ 0.0225} \\
+Full QC-HGT (C input) & \bfseries \shortstack{0.6921\\$\pm$ 0.0206} & \shortstack{0.5718\\$\pm$ 0.0135} & \bfseries \shortstack{0.6921\\$\pm$ 0.0194} & \shortstack{0.6461\\$\pm$ 0.0305} & \bfseries \shortstack{0.6938\\$\pm$ 0.0203} & \shortstack{0.6592\\$\pm$ 0.0183} \\
+\bottomrule
+\end{tabular*}
+\end{table*}
+
+Under P1 clean testing, QC-HGT has Accuracy 0.6921 and adapted LGF-MLTG 0.6909, while their Macro-F1 ranking is reversed (0.7542 versus 0.7567). Adapted LGF-MLTG has higher Noise, Drift, and Avg. Robustness Accuracy, whereas QC-HGT has higher Clean, Missing, and Time Shift means. At noise strength 0.4, CNN Macro-F1 is 0.5716 versus QC-HGT 0.5084; at drift strength 0.01, native HGT scores 0.6420 versus QC-HGT 0.6309. These reversals qualify aggregate robustness comparisons.
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.92\textwidth]{figures/external_comparison.png}
+\caption{QC-HGT and external adaptations on principal P1/P2 Macro-F1 endpoints. Error bars show five-seed sample SD. This figure summarizes the main-paper tables rather than an additional experiment.}
+\end{figure*}

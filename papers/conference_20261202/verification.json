@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "writing_guide": "docs/论文写作技巧.docx",
+  "writing_guide_sha256": "0c9cc85d9855f2907403e455acde5acf345630268fa7f3dd5929c9a5e6ec5a01",
+  "scientific_basis": "papers/revision_20261129",
+  "original_review_unchanged": true,
+  "prior_conference_unchanged": true,
+  "original_tables_preserved_across_main_and_supplement": 8,
+  "additional_main_diagnostic_table": "exact subset of original Table V",
+  "original_figure_assets_preserved": 4,
+  "references_unchanged": 12,
+  "abstract_words": 181,
+  "prior_prose_words": 4447,
+  "main_prose_words": 2345,
+  "critical_qualifications_retained": true,
+  "new_experiments_run": false,
+  "documents": {
+    "manuscript": {
+      "pages": 5,
+      "tables": 5,
+      "table_cells_verified": 153,
+      "embedded_figures": 1,
+      "editable_display_equations": 6,
+      "prose_paragraph_anchors_verified": 39
+    },
+    "supplementary": {
+      "pages": 4,
+      "tables": 4,
+      "table_cells_verified": 160,
+      "embedded_figures": 3,
+      "editable_display_equations": 0,
+      "prose_paragraph_anchors_verified": 20
+    }
+  },
+  "artifacts": {
+    "manuscript.md": "3277c65d15ec3f7b466a49632715ad727706a810111d24b199126f533f2cb442",
+    "manuscript.docx": "7c6125308602642b87308639aaf0e1b25c2a4fdc8fbdd080c5d075b188ca75e8",
+    "manuscript.pdf": "b29806f139c4027265cb6042ca77821b5c146fa93b516ebf2eabddceedfd6eb2",
+    "supplementary.md": "33c8c2a12e9a1865cf5bcbf93c66bebd9d7cf9ff69c1b6d30ea26770e1b9e664",
+    "supplementary.docx": "0f3054f6b699e7d2b1e0a92c23405fcce859c495bef3d92bb9da1d0ef3366904",
+    "supplementary.pdf": "a1caf94964827e7ad8125f394e574faf5c2d03e911a5648c9082d4a0a0f91090",
+    "latex/main.tex": "a76c6e5168b956ecd670d81735f9b0263440d0e2673f54834f76d48d68dc6019",
+    "latex/manuscript.tex": "f2490591744c96919ecc9dd77404501a1bbadccbe05a96f1e81a30e6b0e7ca49",
+    "latex/supplementary.tex": "62aeacaf454390a757ebcbf196ecdb4b0f979a421e460d73bba45f8da6ebd5db",
+    "latex/supplementary_body.tex": "a6b01fd2b92728ed2ccd617358eda975a03567d9bb2f61033d541cca38214635"
+  }
+}

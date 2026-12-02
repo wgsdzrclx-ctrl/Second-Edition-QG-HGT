@@ -1,0 +1,3448 @@
+{
+  "source_test_sha256": {
+    "results/paper_revision_20261115/protocol_1/cnn/seed_0/test_result.json": "a28631d92561f72400dd27934905b8fc71611271286a3de4fd945945ee8caec9",
+    "results/paper_revision_20261115/protocol_1/cnn/seed_1/test_result.json": "28d0a87ea4c1200dc22ac9bd1ee58d24d3c57372a02d26f3d39ab0df62ca99b4",
+    "results/paper_revision_20261115/protocol_1/cnn/seed_2/test_result.json": "1741e3dc4fadb8509732e181f87fdd800f2cdd8c50b9a3e92adf7cab05bbc7a2",
+    "results/paper_revision_20261115/protocol_1/cnn/seed_3/test_result.json": "1eb182696099a93f85fd6227febf380291e16dc7f7dbbe703b269e0bebe494be",
+    "results/paper_revision_20261115/protocol_1/cnn/seed_4/test_result.json": "b9fceae60848240054ad23cb63fb057a27ab8d0222b8bc0b4998b092f152c20b",
+    "results/paper_revision_20261115/protocol_1/gcn_id/seed_0/test_result.json": "f1a69e2d9ef398e584b6c7283a5203aa64b8ac150a7173b6f01899893ef7b8bb",
+    "results/paper_revision_20261115/protocol_1/gcn_id/seed_1/test_result.json": "f6eb51b09257f46db30c66b2052596786c4fbcd4fedf2812d0159c60205fa2b5",
+    "results/paper_revision_20261115/protocol_1/gcn_id/seed_2/test_result.json": "bd669d4eddcb8fe35cc1e437ba744e1a795799faf9ef51ab77c2c9d9985b3be5",
+    "results/paper_revision_20261115/protocol_1/gcn_id/seed_3/test_result.json": "36245e2b6a6f73c290eb6ccc2943c5ef3ec64ef8e61855e7bd25f1a2ea4fa03d",
+    "results/paper_revision_20261115/protocol_1/gcn_id/seed_4/test_result.json": "71cdf8fb1b6df007e611dee4655d5494506da30df6ef55d6c0a8eb0dce707675",
+    "results/paper_revision_20261115/protocol_1/hgt_id/seed_0/test_result.json": "311f54c9f1f41eb803215d15ffeb0ad485fdfcccef4e87396ef3c2c65e9f17d9",
+    "results/paper_revision_20261115/protocol_1/hgt_id/seed_1/test_result.json": "808ab192b8564d00003240204ad09e2ae0963f2e85a949abb24674222375f7f2",
+    "results/paper_revision_20261115/protocol_1/hgt_id/seed_2/test_result.json": "afa93b5a2dacb85f111e070db83c4b91b2f0abdf5235ead036faad57799eba21",
+    "results/paper_revision_20261115/protocol_1/hgt_id/seed_3/test_result.json": "3dc6cf515ba799a18cfd113063a5b7f2f6cf5e8abea6378f77607a2f01e13866",
+    "results/paper_revision_20261115/protocol_1/hgt_id/seed_4/test_result.json": "a8447afc70e3251734a3d56f90a7210df0b7aa7b9629813ae5fb4ac66d15ffaa",
+    "results/paper_revision_20261115/protocol_1/qc_full/seed_0/test_result.json": "14812c807b753a38c6d74ebfc9a80d4584e0ad5768230a35ba554761432321b3",
+    "results/paper_revision_20261115/protocol_1/qc_full/seed_1/test_result.json": "ad9b46f141067e8bf16bbad15087af24d28f55a6ee384e182259869adf0b8305",
+    "results/paper_revision_20261115/protocol_1/qc_full/seed_2/test_result.json": "a1be5a3033f38da2a3519f807d5d0cf5f50e3a2203c0653be88b5104f753777e",
+    "results/paper_revision_20261115/protocol_1/qc_full/seed_3/test_result.json": "99f3e3921ca8a4515626f819f3d764442df2c8c17012c57da9ac691ae2efda3a",
+    "results/paper_revision_20261115/protocol_1/qc_full/seed_4/test_result.json": "a2a4176658872c60adab4c9456139ac470f1f1dee308cce63b6e0668d0a85006",
+    "results/paper_revision_20261115/protocol_2/hgt_id/seed_0/test_result.json": "d16c26f3895797b028b9325dbd9c86c322c8f899a9129c7e42938330f94ebc7a",
+    "results/paper_revision_20261115/protocol_2/hgt_id/seed_1/test_result.json": "c24f6747129b8de72506b71adb6d651da84397f7203891c2b67e78309348dabf",
+    "results/paper_revision_20261115/protocol_2/hgt_id/seed_2/test_result.json": "75da7fcce5caf321d977c037affb94f2a5567dcb9c74d56c5ac04a49f525ccb1",
+    "results/paper_revision_20261115/protocol_2/hgt_id/seed_3/test_result.json": "0bd2f2e95fa98f22c214679943cb3423b7ca4ec0053ff6c4367fc5f8833c61c0",
+    "results/paper_revision_20261115/protocol_2/hgt_id/seed_4/test_result.json": "6ce6e19c5eade02e8cc9421e045efbd33f4edbc70886d01311dc2c2ed5182b2c",
+    "results/paper_revision_20261115/protocol_2/input_A/seed_0/test_result.json": "40a64585985660581b9a79f9c1b47de4e8b5bd3ba5b99008b0b1a62286e67b8e",
+    "results/paper_revision_20261115/protocol_2/input_A/seed_1/test_result.json": "8c8be7d93b6829f5217b6e0e5b096fe0cb9d3ba515ea955f380f18136c6c6403",
+    "results/paper_revision_20261115/protocol_2/input_A/seed_2/test_result.json": "cf4dc066b31a5209d0246bcd3019f8b903d85b64abf2a55ab37f2a77dbcbb823",
+    "results/paper_revision_20261115/protocol_2/input_A/seed_3/test_result.json": "a042cb1087b19f0028bad4bbeaedda52bb9ab9a9f54982b98ff4f3a495b999cb",
+    "results/paper_revision_20261115/protocol_2/input_A/seed_4/test_result.json": "64e0917113611449a5326f74c0469cd7cc5dcc0a655355850742bc9bfecf5234",
+    "results/paper_revision_20261115/protocol_2/input_B/seed_0/test_result.json": "41426511ef3455d370e0c1437886ab2810a66907bd7ad675bb0bb16d98291f79",
+    "results/paper_revision_20261115/protocol_2/input_B/seed_1/test_result.json": "877c31bf1a5656d5a9787a920edc4b40c902579422629dee8e3b58e5d485f9ec",
+    "results/paper_revision_20261115/protocol_2/input_B/seed_2/test_result.json": "8249e00703b080384a77852244167ce34666cfafa29fb5fb6dee6b1ccc05bb85",
+    "results/paper_revision_20261115/protocol_2/input_B/seed_3/test_result.json": "a42dbb97f103579fb02e35af2036922f7fd656e5eb084682b9c3fd04cc492f78",
+    "results/paper_revision_20261115/protocol_2/input_B/seed_4/test_result.json": "ddaf6186753bbb180ed805beff69353ef5b09d835176ac4ba3038f469f0a8e2a",
+    "results/paper_revision_20261115/protocol_2/input_C/seed_0/test_result.json": "bfee42a2b732efc9675e95099c63fd43efa431293bab4afc79ab7abd8421ed53",
+    "results/paper_revision_20261115/protocol_2/input_C/seed_1/test_result.json": "17367df1bfe9d64bbfff21649016de739e00b4a4f1690b7bf8083e675f73fe2c",
+    "results/paper_revision_20261115/protocol_2/input_C/seed_2/test_result.json": "34648a2b55565ccb03909efdaf71f11e6d798a6b43b2f4493d77f83f92325d91",
+    "results/paper_revision_20261115/protocol_2/input_C/seed_3/test_result.json": "fc04fe99947b0d3ea1ebd2510efe28e946db4b4b9f3bc191b92fd344a77f7d82",
+    "results/paper_revision_20261115/protocol_2/input_C/seed_4/test_result.json": "dce4f31b74710725f089782f955d8714b7ade43c73c1e5f5abb2b3a683c08f17",
+    "results/paper_revision_20261115/protocol_2/input_D/seed_0/test_result.json": "525b3c737f007abceed7962f833c9af3612eff62eae7295afff30e0a3912d699",
+    "results/paper_revision_20261115/protocol_2/input_D/seed_1/test_result.json": "f8a030c5f8ff9340419c7ee8590861bc12bf8a11ec5616bfc0b1af2270c3a8a4",
+    "results/paper_revision_20261115/protocol_2/input_D/seed_2/test_result.json": "45dfbe8d69ec87164dff32b7726fd80db356dbe7c94144fe7824e84cdd997f1d",
+    "results/paper_revision_20261115/protocol_2/input_D/seed_3/test_result.json": "3991275a3b93295fe529a68c3eab98643c3b2885403bdabc4bbe204900abfbda",
+    "results/paper_revision_20261115/protocol_2/input_D/seed_4/test_result.json": "12a0883bb128ea24a2ed78df5eb0fde4105ccc9bbc5f9757ae0874fdfb661371",
+    "results/paper_revision_20261115/protocol_2/qc_consistency/seed_0/test_result.json": "85f20544eca06b7e9ad13e4e44d30299aabc71da995a54a195d51cd57a5f9426",
+    "results/paper_revision_20261115/protocol_2/qc_consistency/seed_1/test_result.json": "03697fda3d4c7380038de4fdf38aff3d59f0963158613cbd3f4087b3538effb7",
+    "results/paper_revision_20261115/protocol_2/qc_consistency/seed_2/test_result.json": "a9a26173ee0cdd180816e10f9f8f8544230a1056f040de69e7c5b8582033b8be",
+    "results/paper_revision_20261115/protocol_2/qc_consistency/seed_3/test_result.json": "69df069bf7c255f60a6531d632773dbaac1cbaf8cd4e645a26f3897152a84379",
+    "results/paper_revision_20261115/protocol_2/qc_consistency/seed_4/test_result.json": "2d4803ff166df7e201dd75b4a45b72a0b1c3abf68a822b683faa3af2104c3892",
+    "results/paper_revision_20261115/protocol_2/qc_none/seed_0/test_result.json": "b2158402d728c6672ac0451a7b3ebbf64c38726720e5ee0351e458fa35d46150",
+    "results/paper_revision_20261115/protocol_2/qc_none/seed_1/test_result.json": "c653ab1ae5684b9212fd8d73d383aa273b90a1073368c7baf8a7ab6e520987f7",
+    "results/paper_revision_20261115/protocol_2/qc_none/seed_2/test_result.json": "cf52f7763096b7d7e46300996e8b6e30fd72ecf62d19ae9bb8e43173241c0c75",
+    "results/paper_revision_20261115/protocol_2/qc_none/seed_3/test_result.json": "a2deb82333057e4c33161e3b33a856cb0015411189abf6aa9d53e454b6343461",
+    "results/paper_revision_20261115/protocol_2/qc_none/seed_4/test_result.json": "ea893158abe3c986a5b79f1b50f99e31cddc959508a787ad1d730d0b597dcf77",
+    "results/paper_revision_20261115/protocol_2/qc_quality/seed_0/test_result.json": "6138728ab875b61f22a4bb3d3d896666f946bdb2e5628ff798e4a4a8fd12b35c",
+    "results/paper_revision_20261115/protocol_2/qc_quality/seed_1/test_result.json": "c17280042287cf75e82fa7b38b021cf4e32f3b6f0bd3957d30f6d9084cc6e066",
+    "results/paper_revision_20261115/protocol_2/qc_quality/seed_2/test_result.json": "cbc30a0905c86266a076e8a90dc917365df671b9edc2beaf18d65c2124103c41",
+    "results/paper_revision_20261115/protocol_2/qc_quality/seed_3/test_result.json": "4a4576bbc5403e3dc4f535ccd25883602c2eef6005c16361b2af21bd199ae50e",
+    "results/paper_revision_20261115/protocol_2/qc_quality/seed_4/test_result.json": "d8acc16de3a42bf5ba946c671daf1688e2c25667e4a8e3cc86a6bd64893ec639",
+    "results/recent_comparison_20261128/protocol_1/gnn_tam/seed_0/test_result.json": "e5dba2a06247b3681aafb81be778f9f807ef2bf2d34014581820e7ec0cbd911f",
+    "results/recent_comparison_20261128/protocol_1/gnn_tam/seed_1/test_result.json": "a23b09faca11f263135f5217afbeaa77c4a42eae8cab6cfdc2a3f85e064a569e",
+    "results/recent_comparison_20261128/protocol_1/gnn_tam/seed_2/test_result.json": "9e9f5077e04216cbb910f1f602e0545d5ea0357191e66a6d870eb0e178606163",
+    "results/recent_comparison_20261128/protocol_1/gnn_tam/seed_3/test_result.json": "2a26a6507a5bc2297427901ed271e3f8424643a8b729a81f7e35753a0f987b09",
+    "results/recent_comparison_20261128/protocol_1/gnn_tam/seed_4/test_result.json": "6398b2f3c0acd2535518ee79259029d98d3c734c4575d1b47578551b493abd00",
+    "results/recent_comparison_20261128/protocol_1/lgf_mltg/seed_0/test_result.json": "b342441c507f74ab61e770e824feb76f89f2dac6ffca510638ac1b1c65a7187f",
+    "results/recent_comparison_20261128/protocol_1/lgf_mltg/seed_1/test_result.json": "fe621d442a96bf580c93811bc872cf7060e7d7206f7a89786d77472a6dc7cded",
+    "results/recent_comparison_20261128/protocol_1/lgf_mltg/seed_2/test_result.json": "3ba56dc24289ff0ecdacb3436aca85342d571cc9b3f9200548cff678a411dada",
+    "results/recent_comparison_20261128/protocol_1/lgf_mltg/seed_3/test_result.json": "0eef008b07ba872c6c8ff7c4c508e3b6b2e4cdcf3a87fb5ff9ee5e10e9be08be",
+    "results/recent_comparison_20261128/protocol_1/lgf_mltg/seed_4/test_result.json": "3eb5c1271e6ff8789658e9b4c81f1192862ef96b9dc27eb572f631da242ea087",
+    "results/recent_comparison_20261128/protocol_2/gnn_tam/seed_0/test_result.json": "082578ed54b287bf6431a4f82b4d7135f9969e34e317b2f16c8fc617c945ca5a",
+    "results/recent_comparison_20261128/protocol_2/gnn_tam/seed_1/test_result.json": "4de5a25f5fa4ef75a2e8b939f249b95b9358882452be4f54b1df5746aefa22e1",
+    "results/recent_comparison_20261128/protocol_2/gnn_tam/seed_2/test_result.json": "92301bc136ed977ac5923928d907fa2412e0801be2e368f5ccdd56c67e9b86fd",
+    "results/recent_comparison_20261128/protocol_2/gnn_tam/seed_3/test_result.json": "92fb166ced79d0fe00fd95fb4ed9f0fec587df6eead3d0b0c83641b907233308",
+    "results/recent_comparison_20261128/protocol_2/gnn_tam/seed_4/test_result.json": "4ee03ad5f03951a44e6bd1409a35bf563fb3815cc35cbd40d7f7d4d4517c0a6b",
+    "results/recent_comparison_20261128/protocol_2/lgf_mltg/seed_0/test_result.json": "ee00016a867b717a27b92ca6a968ff9117febfec5ed4b9caa41d7c713fb484d8",
+    "results/recent_comparison_20261128/protocol_2/lgf_mltg/seed_1/test_result.json": "4a053cbce1f57d5100f787af49308e226f7bebfc473e01eedfab07ed144e4439",
+    "results/recent_comparison_20261128/protocol_2/lgf_mltg/seed_2/test_result.json": "1df2d2cecc03f69aa2f2bc0b46fa7f969a22a11f868bd756a1067186f1736790",
+    "results/recent_comparison_20261128/protocol_2/lgf_mltg/seed_3/test_result.json": "8d75017cb8f7838edd583695171742ee952b476fa912a4c7d71caa3c3a2a662f",
+    "results/recent_comparison_20261128/protocol_2/lgf_mltg/seed_4/test_result.json": "af95bf483ffb03eb1e4d0ac314b33ce4b43796a9819154197571bf2e82046b02"
+  },
+  "p1": {
+    "cnn": {
+      "macro_f1": {
+        "Clean": {
+          "mean": 0.5815812821911337,
+          "std_ddof1": 0.010223583693474493,
+          "seeds": [
+            0.5795394859083147,
+            0.5658044699036211,
+            0.5869763525668616,
+            0.5823740577869388,
+            0.5932120447899321
+          ]
+        },
+        "Noise": {
+          "mean": 0.5769511460590327,
+          "std_ddof1": 0.009118298599510322,
+          "seeds": [
+            0.5756681163944585,
+            0.5631672151562516,
+            0.5812257858324412,
+            0.5766718803973582,
+            0.5880227325146545
+          ]
+        },
+        "Missing": {
+          "mean": 0.5754244206069756,
+          "std_ddof1": 0.011043134444689767,
+          "seeds": [
+            0.5699769057431073,
+            0.563644949075609,
+            0.5789431810731882,
+            0.5719578625316635,
+            0.59259920461131
+          ]
+        },
+        "Drift": {
+          "mean": 0.5727831133349042,
+          "std_ddof1": 0.013369868580245073,
+          "seeds": [
+            0.5735277881615863,
+            0.5518254527620915,
+            0.5775984889612159,
+            0.5723117156737688,
+            0.5886521211158581
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.551272257647499,
+          "std_ddof1": 0.01297413520352719,
+          "seeds": [
+            0.5475590999391247,
+            0.5336345491206723,
+            0.5501755103853562,
+            0.5555936769667021,
+            0.5693984518256396
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 0.5703710716510774,
+          "std_ddof1": 0.011198313380201637,
+          "seeds": [
+            0.5673417631962768,
+            0.5551834230380467,
+            0.573377229465078,
+            0.5696985996202312,
+            0.5862543429357544
+          ]
+        }
+      },
+      "accuracy": {
+        "Clean": {
+          "mean": 0.5357,
+          "std_ddof1": 0.010127931674335115,
+          "seeds": [
+            0.5455,
+            0.5205,
+            0.541,
+            0.541,
+            0.5305
+          ]
+        },
+        "Noise": {
+          "mean": 0.532525,
+          "std_ddof1": 0.009374749996666607,
+          "seeds": [
+            0.5437500000000001,
+            0.518875,
+            0.535375,
+            0.53625,
+            0.528375
+          ]
+        },
+        "Missing": {
+          "mean": 0.531475,
+          "std_ddof1": 0.006642165262548064,
+          "seeds": [
+            0.5384375,
+            0.5205,
+            0.5339375,
+            0.531875,
+            0.532625
+          ]
+        },
+        "Drift": {
+          "mean": 0.528725,
+          "std_ddof1": 0.011982213380673882,
+          "seeds": [
+            0.541125,
+            0.508875,
+            0.5311250000000001,
+            0.53325,
+            0.52925
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.514875,
+          "std_ddof1": 0.009055385138137447,
+          "seeds": [
+            0.5181250000000001,
+            0.5001249999999999,
+            0.512625,
+            0.522125,
+            0.521375
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 0.527815,
+          "std_ddof1": 0.00833544015034599,
+          "seeds": [
+            0.535975,
+            0.513775,
+            0.5294,
+            0.531075,
+            0.52885
+          ]
+        }
+      },
+      "far": {
+        "Clean": {
+          "mean": 0.7457725947521866,
+          "std_ddof1": 0.09617456723306944,
+          "seeds": [
+            0.6005830903790087,
+            0.8163265306122449,
+            0.7288629737609329,
+            0.7346938775510204,
+            0.8483965014577259
+          ]
+        },
+        "Noise": {
+          "mean": 0.748396501457726,
+          "std_ddof1": 0.09062906253048697,
+          "seeds": [
+            0.6027696793002915,
+            0.8046647230320699,
+            0.7441690962099126,
+            0.75,
+            0.8403790087463557
+          ]
+        },
+        "Missing": {
+          "mean": 0.7494169096209913,
+          "std_ddof1": 0.09397973711177696,
+          "seeds": [
+            0.5980320699708455,
+            0.8090379008746356,
+            0.7438046647230321,
+            0.7529154518950438,
+            0.8432944606413995
+          ]
+        },
+        "Drift": {
+          "mean": 0.7615160349854228,
+          "std_ddof1": 0.08945497730040566,
+          "seeds": [
+            0.619533527696793,
+            0.8352769679300291,
+            0.7536443148688047,
+            0.7580174927113703,
+            0.8411078717201166
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.7969387755102041,
+          "std_ddof1": 0.05950977601771166,
+          "seeds": [
+            0.6946064139941691,
+            0.8345481049562682,
+            0.8221574344023324,
+            0.7959183673469388,
+            0.8374635568513119
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 0.7611370262390671,
+          "std_ddof1": 0.08497370761734907,
+          "seeds": [
+            0.6225947521865889,
+            0.8185131195335277,
+            0.7615160349854228,
+            0.7619533527696793,
+            0.8411078717201166
+          ]
+        }
+      },
+      "ece": {
+        "Clean": {
+          "mean": 0.03909222788587212,
+          "std_ddof1": 0.01411335624366898,
+          "seeds": [
+            0.020973627392202612,
+            0.02852101524546741,
+            0.05096754790842531,
+            0.04140331735834479,
+            0.053595631524920466
+          ]
+        },
+        "Noise": {
+          "mean": 0.04016325760576874,
+          "std_ddof1": 0.01335538729125426,
+          "seeds": [
+            0.024468871469609438,
+            0.028209804991260162,
+            0.053493450467474765,
+            0.042627660481259225,
+            0.05201650061924011
+          ]
+        },
+        "Missing": {
+          "mean": 0.041187747636716815,
+          "std_ddof1": 0.011461540340628264,
+          "seeds": [
+            0.02638649792736396,
+            0.03178296662168577,
+            0.05283688150066883,
+            0.04616224440792576,
+            0.04877014772593975
+          ]
+        },
+        "Drift": {
+          "mean": 0.043579589020833365,
+          "std_ddof1": 0.014902532996047433,
+          "seeds": [
+            0.021052807205356648,
+            0.03695963628962636,
+            0.05928667036257683,
+            0.05016204339731485,
+            0.05043678784929215
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.049011378797516235,
+          "std_ddof1": 0.015822226095543526,
+          "seeds": [
+            0.03391678762156516,
+            0.03663807141873986,
+            0.0735796199264005,
+            0.04794889209885151,
+            0.05297352292202414
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 0.04302594413951039,
+          "std_ddof1": 0.013045531673658817,
+          "seeds": [
+            0.026442292430251833,
+            0.033074689188599585,
+            0.05840670075155795,
+            0.04661261695865542,
+            0.05059342136848718
+          ]
+        }
+      },
+      "nll": {
+        "Clean": {
+          "mean": 1.420403054446415,
+          "std_ddof1": 0.007647875580282342,
+          "seeds": [
+            1.4220155722457337,
+            1.4289146922085376,
+            1.4217106618804123,
+            1.4214643173593535,
+            1.407910028538038
+          ]
+        },
+        "Noise": {
+          "mean": 1.4388741027733565,
+          "std_ddof1": 0.008114275416361935,
+          "seeds": [
+            1.4395055227696112,
+            1.4416192579542664,
+            1.4443293910978077,
+            1.444119180721148,
+            1.4247971613239487
+          ]
+        },
+        "Missing": {
+          "mean": 1.433539325347737,
+          "std_ddof1": 0.009208590825466972,
+          "seeds": [
+            1.4356437807603877,
+            1.4348215470533616,
+            1.4396808894238702,
+            1.4399557068735738,
+            1.4175947026274924
+          ]
+        },
+        "Drift": {
+          "mean": 1.4529386551437338,
+          "std_ddof1": 0.010172373892546003,
+          "seeds": [
+            1.4472283333965268,
+            1.4544764132526333,
+            1.4545839031256842,
+            1.4678594683280866,
+            1.4405451576157384
+          ]
+        },
+        "Time Shift": {
+          "mean": 1.5150302944837288,
+          "std_ddof1": 0.02694727399272424,
+          "seeds": [
+            1.5103663647577792,
+            1.5128443104786582,
+            1.5493507581871049,
+            1.5270135123508477,
+            1.4755765266442538
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 1.4547843406192587,
+          "std_ddof1": 0.01205293587079324,
+          "seeds": [
+            1.4536775564889384,
+            1.4557166151584562,
+            1.4655251662516675,
+            1.463780715029446,
+            1.4352216501677852
+          ]
+        }
+      }
+    },
+    "gcn_id": {
+      "macro_f1": {
+        "Clean": {
+          "mean": 0.6369160653378152,
+          "std_ddof1": 0.017092996558864752,
+          "seeds": [
+            0.6079566628183617,
+            0.644827607875917,
+            0.6510074460574838,
+            0.6451207895705444,
+            0.635667820366769
+          ]
+        },
+        "Noise": {
+          "mean": 0.5456010934251936,
+          "std_ddof1": 0.011909005152141017,
+          "seeds": [
+            0.5253430585258366,
+            0.5488190744116592,
+            0.5473801659134636,
+            0.5569017584727525,
+            0.5495614098022559
+          ]
+        },
+        "Missing": {
+          "mean": 0.6367559797196464,
+          "std_ddof1": 0.017283646186156115,
+          "seeds": [
+            0.6066939493702173,
+            0.6458895153898991,
+            0.6477701689902209,
+            0.6460312030710988,
+            0.637395061776796
+          ]
+        },
+        "Drift": {
+          "mean": 0.5985515021613531,
+          "std_ddof1": 0.016246126255100517,
+          "seeds": [
+            0.5718787207425917,
+            0.6073403211281527,
+            0.6142172854623998,
+            0.6027580858800121,
+            0.5965630975936094
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.6379472789315622,
+          "std_ddof1": 0.0160277553620051,
+          "seeds": [
+            0.6100705794784589,
+            0.6469043386974147,
+            0.6489653434572823,
+            0.6448646541833595,
+            0.6389314788412958
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 0.6111223667914804,
+          "std_ddof1": 0.015489303745845992,
+          "seeds": [
+            0.5841360514974644,
+            0.618968553003405,
+            0.6212206265627175,
+            0.6193173809356644,
+            0.6119692219581506
+          ]
+        }
+      },
+      "accuracy": {
+        "Clean": {
+          "mean": 0.6101,
+          "std_ddof1": 0.014506033227591877,
+          "seeds": [
+            0.602,
+            0.6195,
+            0.6275,
+            0.611,
+            0.5905
+          ]
+        },
+        "Noise": {
+          "mean": 0.52505,
+          "std_ddof1": 0.006185668920981788,
+          "seeds": [
+            0.521875,
+            0.530125,
+            0.528625,
+            0.529,
+            0.515625
+          ]
+        },
+        "Missing": {
+          "mean": 0.6105625,
+          "std_ddof1": 0.01353179127092935,
+          "seeds": [
+            0.6016250000000001,
+            0.621125,
+            0.625375,
+            0.6120000000000001,
+            0.5926875
+          ]
+        },
+        "Drift": {
+          "mean": 0.569975,
+          "std_ddof1": 0.013485640511299427,
+          "seeds": [
+            0.560125,
+            0.58075,
+            0.58625,
+            0.5685,
+            0.55425
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.611225,
+          "std_ddof1": 0.013224444695335989,
+          "seeds": [
+            0.605125,
+            0.6218750000000001,
+            0.625625,
+            0.61075,
+            0.59275
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 0.585475,
+          "std_ddof1": 0.011849604423777175,
+          "seeds": [
+            0.578075,
+            0.595,
+            0.59825,
+            0.58645,
+            0.5696
+          ]
+        }
+      },
+      "far": {
+        "Clean": {
+          "mean": 0.7253644314868805,
+          "std_ddof1": 0.12105972982350469,
+          "seeds": [
+            0.6209912536443148,
+            0.6997084548104956,
+            0.60932944606414,
+            0.8075801749271136,
+            0.8892128279883382
+          ]
+        },
+        "Noise": {
+          "mean": 0.8438775510204082,
+          "std_ddof1": 0.0722758694674677,
+          "seeds": [
+            0.7776967930029155,
+            0.837463556851312,
+            0.771865889212828,
+            0.8957725947521866,
+            0.9365889212827988
+          ]
+        },
+        "Missing": {
+          "mean": 0.7164723032069971,
+          "std_ddof1": 0.12114483210124688,
+          "seeds": [
+            0.6126093294460642,
+            0.689139941690962,
+            0.6005830903790088,
+            0.7999271137026238,
+            0.8801020408163265
+          ]
+        },
+        "Drift": {
+          "mean": 0.7650145772594752,
+          "std_ddof1": 0.10327965191494769,
+          "seeds": [
+            0.6887755102040816,
+            0.7332361516034985,
+            0.6596209912536444,
+            0.8403790087463556,
+            0.903061224489796
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.7180758017492711,
+          "std_ddof1": 0.1238760466271171,
+          "seeds": [
+            0.6049562682215743,
+            0.6865889212827988,
+            0.607871720116618,
+            0.8068513119533528,
+            0.8841107871720116
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 0.7519825072886297,
+          "std_ddof1": 0.10820066463828597,
+          "seeds": [
+            0.6593294460641399,
+            0.7271137026239067,
+            0.6481049562682216,
+            0.8285714285714285,
+            0.8967930029154518
+          ]
+        }
+      },
+      "ece": {
+        "Clean": {
+          "mean": 0.08758405799865722,
+          "std_ddof1": 0.020860090738126762,
+          "seeds": [
+            0.08706441652029752,
+            0.09534957180544734,
+            0.11639068530499935,
+            0.07956498482450843,
+            0.059550631538033486
+          ]
+        },
+        "Noise": {
+          "mean": 0.10437504984252155,
+          "std_ddof1": 0.009569629609188756,
+          "seeds": [
+            0.10862629862129689,
+            0.09347333503514528,
+            0.11716212569456547,
+            0.10615712855476886,
+            0.09645636130683125
+          ]
+        },
+        "Missing": {
+          "mean": 0.08833135458258912,
+          "std_ddof1": 0.019768480387058765,
+          "seeds": [
+            0.08659274617489426,
+            0.09796552902041003,
+            0.11506941761728376,
+            0.0797513313665986,
+            0.06227774873375893
+          ]
+        },
+        "Drift": {
+          "mean": 0.07542106672059745,
+          "std_ddof1": 0.016923386143904925,
+          "seeds": [
+            0.07947951661609114,
+            0.08047989627812059,
+            0.09747359079495073,
+            0.06794323218986392,
+            0.05172909772396087
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.08908012736160308,
+          "std_ddof1": 0.019928097958071805,
+          "seeds": [
+            0.08979061754979192,
+            0.09878475413285195,
+            0.1154191127466038,
+            0.07859793543908747,
+            0.06280821693968026
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 0.08910779061798006,
+          "std_ddof1": 0.016407498878883063,
+          "seeds": [
+            0.0902163850273937,
+            0.09373380869738758,
+            0.1120387328941375,
+            0.08244019178338349,
+            0.06710983468759804
+          ]
+        }
+      },
+      "nll": {
+        "Clean": {
+          "mean": 1.1699343241881,
+          "std_ddof1": 0.02528054113882052,
+          "seeds": [
+            1.2056056123452277,
+            1.1589429183690008,
+            1.1864889968838872,
+            1.1449028769908118,
+            1.153731216351572
+          ]
+        },
+        "Noise": {
+          "mean": 2.6826732913540488,
+          "std_ddof1": 0.14081264537719465,
+          "seeds": [
+            2.529560458750629,
+            2.535340507948067,
+            2.7807775891347157,
+            2.8289375090116757,
+            2.738750391925156
+          ]
+        },
+        "Missing": {
+          "mean": 1.1707608783932184,
+          "std_ddof1": 0.025139118335019004,
+          "seeds": [
+            1.2059516333192772,
+            1.158369531188006,
+            1.187951227731524,
+            1.1462456060962647,
+            1.1552863936310196
+          ]
+        },
+        "Drift": {
+          "mean": 1.7706301754677722,
+          "std_ddof1": 0.09829014406249782,
+          "seeds": [
+            1.8020017519849365,
+            1.6776171855581548,
+            1.9079920305248732,
+            1.7930739582609738,
+            1.6724659510099231
+          ]
+        },
+        "Time Shift": {
+          "mean": 1.172026379715898,
+          "std_ddof1": 0.02438361708710887,
+          "seeds": [
+            1.205745760582625,
+            1.159366655055174,
+            1.1895356162032324,
+            1.148828830360249,
+            1.1566550363782102
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 1.593370320664831,
+          "std_ddof1": 0.042092188213780656,
+          "seeds": [
+            1.589842247591349,
+            1.5378126821874816,
+            1.650841538265174,
+            1.6126663019650855,
+            1.5756888333150658
+          ]
+        }
+      }
+    },
+    "hgt_id": {
+      "macro_f1": {
+        "Clean": {
+          "mean": 0.7366001880710001,
+          "std_ddof1": 0.030306102713986854,
+          "seeds": [
+            0.7533648126457297,
+            0.6937742964104585,
+            0.7166861624474145,
+            0.7523318842192617,
+            0.7668437846321361
+          ]
+        },
+        "Noise": {
+          "mean": 0.5910667560877122,
+          "std_ddof1": 0.024726462094719192,
+          "seeds": [
+            0.6078113287764532,
+            0.5608794632930687,
+            0.5676663485337171,
+            0.6057700374839661,
+            0.6132066023513559
+          ]
+        },
+        "Missing": {
+          "mean": 0.7372095263314362,
+          "std_ddof1": 0.030234003934659952,
+          "seeds": [
+            0.7537670528384857,
+            0.6942120740491202,
+            0.7176125502207533,
+            0.753530673765852,
+            0.7669252807829697
+          ]
+        },
+        "Drift": {
+          "mean": 0.6955252915905031,
+          "std_ddof1": 0.03726631069928058,
+          "seeds": [
+            0.7078603122903828,
+            0.6544079269416853,
+            0.6634206842098849,
+            0.7056217158098825,
+            0.7463158187006801
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.7367425540801423,
+          "std_ddof1": 0.0299464665057972,
+          "seeds": [
+            0.7517364788279898,
+            0.6945145803523092,
+            0.7175610197856161,
+            0.7517647047229492,
+            0.7681359867118471
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 0.699550730884246,
+          "std_ddof1": 0.030133857702448995,
+          "seeds": [
+            0.7149884451143594,
+            0.6596452237370607,
+            0.676774630594145,
+            0.7140435611097004,
+            0.7323017938659645
+          ]
+        }
+      },
+      "accuracy": {
+        "Clean": {
+          "mean": 0.6784,
+          "std_ddof1": 0.04216989447461303,
+          "seeds": [
+            0.725,
+            0.624,
+            0.645,
+            0.696,
+            0.702
+          ]
+        },
+        "Noise": {
+          "mean": 0.555125,
+          "std_ddof1": 0.027783622648963543,
+          "seeds": [
+            0.581875,
+            0.522,
+            0.528375,
+            0.5740000000000001,
+            0.569375
+          ]
+        },
+        "Missing": {
+          "mean": 0.6794,
+          "std_ddof1": 0.04197508096329302,
+          "seeds": [
+            0.7251875000000001,
+            0.625,
+            0.646125,
+            0.6984375,
+            0.70225
+          ]
+        },
+        "Drift": {
+          "mean": 0.6451,
+          "std_ddof1": 0.03984485537682375,
+          "seeds": [
+            0.677875,
+            0.59875,
+            0.607625,
+            0.6561250000000001,
+            0.685125
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.67825,
+          "std_ddof1": 0.041594301743147426,
+          "seeds": [
+            0.72325,
+            0.624,
+            0.64575,
+            0.6956249999999999,
+            0.7026249999999999
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 0.647455,
+          "std_ddof1": 0.038298806280352926,
+          "seeds": [
+            0.686675,
+            0.59895,
+            0.6148,
+            0.664525,
+            0.672325
+          ]
+        }
+      },
+      "far": {
+        "Clean": {
+          "mean": 0.793002915451895,
+          "std_ddof1": 0.19949020868286882,
+          "seeds": [
+            0.5014577259475219,
+            0.9970845481049563,
+            0.9446064139941691,
+            0.6997084548104956,
+            0.8221574344023324
+          ]
+        },
+        "Noise": {
+          "mean": 0.8822157434402332,
+          "std_ddof1": 0.12057517413154259,
+          "seeds": [
+            0.6909620991253644,
+            0.9985422740524781,
+            0.9650145772594751,
+            0.8542274052478134,
+            0.902332361516035
+          ]
+        },
+        "Missing": {
+          "mean": 0.7873906705539359,
+          "std_ddof1": 0.19980811658519534,
+          "seeds": [
+            0.5010932944606414,
+            0.9970845481049563,
+            0.9387755102040816,
+            0.6865889212827988,
+            0.8134110787172012
+          ]
+        },
+        "Drift": {
+          "mean": 0.8322157434402333,
+          "std_ddof1": 0.16425829071017967,
+          "seeds": [
+            0.5801749271137027,
+            0.9978134110787172,
+            0.9533527696793003,
+            0.7857142857142857,
+            0.8440233236151604
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.7903790087463557,
+          "std_ddof1": 0.19592631200919478,
+          "seeds": [
+            0.5087463556851312,
+            0.9970845481049563,
+            0.9365889212827988,
+            0.6931486880466472,
+            0.8163265306122449
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 0.8159183673469388,
+          "std_ddof1": 0.17566469862091066,
+          "seeds": [
+            0.5564139941690962,
+            0.9975218658892129,
+            0.9465014577259475,
+            0.7412536443148687,
+            0.8379008746355685
+          ]
+        }
+      },
+      "ece": {
+        "Clean": {
+          "mean": 0.037065380302816614,
+          "std_ddof1": 0.017484961177186245,
+          "seeds": [
+            0.0664923186302185,
+            0.03763152731209992,
+            0.028056091718375694,
+            0.03183195622265334,
+            0.021315007630735613
+          ]
+        },
+        "Noise": {
+          "mean": 0.19948894089926034,
+          "std_ddof1": 0.012132443230220157,
+          "seeds": [
+            0.2129949959758669,
+            0.20323942240513862,
+            0.20757045659795403,
+            0.18508992386423054,
+            0.18854990565311164
+          ]
+        },
+        "Missing": {
+          "mean": 0.03768290652781725,
+          "std_ddof1": 0.016952967994738243,
+          "seeds": [
+            0.0657802531151101,
+            0.03819992924295366,
+            0.027726804370060563,
+            0.03493764951080083,
+            0.02176989640016109
+          ]
+        },
+        "Drift": {
+          "mean": 0.06824264722093941,
+          "std_ddof1": 0.02421864798021105,
+          "seeds": [
+            0.0946373968627304,
+            0.07922245909459891,
+            0.07193665888067337,
+            0.06603829501755536,
+            0.02937842624913902
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.03818105824869126,
+          "std_ddof1": 0.017069601973462044,
+          "seeds": [
+            0.06605811336264014,
+            0.039777514681220046,
+            0.028200880357064306,
+            0.035370074225589646,
+            0.021498708616942166
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 0.07625569188490511,
+          "std_ddof1": 0.01621241492885394,
+          "seeds": [
+            0.10105020248629153,
+            0.07972785093337298,
+            0.07263232091516257,
+            0.07127471842579544,
+            0.056593366663903
+          ]
+        }
+      },
+      "nll": {
+        "Clean": {
+          "mean": 0.8263677675199859,
+          "std_ddof1": 0.05670865335826518,
+          "seeds": [
+            0.8240257416340939,
+            0.8965968411787185,
+            0.8669147131416399,
+            0.786343327492233,
+            0.7579582141532442
+          ]
+        },
+        "Noise": {
+          "mean": 4.5756689169391835,
+          "std_ddof1": 0.2952767449464064,
+          "seeds": [
+            4.90511323857683,
+            4.604029859873176,
+            4.803607218615915,
+            4.193601034659167,
+            4.371993232970829
+          ]
+        },
+        "Missing": {
+          "mean": 0.8270885897756561,
+          "std_ddof1": 0.057097611345153135,
+          "seeds": [
+            0.8240372944591046,
+            0.8977638082352843,
+            0.868226431333734,
+            0.7873598273971419,
+            0.7580555874530156
+          ]
+        },
+        "Drift": {
+          "mean": 1.4690459271663572,
+          "std_ddof1": 0.34261190028186306,
+          "seeds": [
+            1.7161629674706949,
+            1.4346987073677733,
+            1.8297056598461232,
+            1.419816860388332,
+            0.9448454407588629
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.8269624232652446,
+          "std_ddof1": 0.05710235594981193,
+          "seeds": [
+            0.8252102414690204,
+            0.8968601455467436,
+            0.8680924983305942,
+            0.7880040821106801,
+            0.7566451488691848
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 1.7051708893844195,
+          "std_ddof1": 0.14322272729733299,
+          "seeds": [
+            1.818912207286951,
+            1.7462232658516523,
+            1.84757164789202,
+            1.5952283263904927,
+            1.5179189995009816
+          ]
+        }
+      }
+    },
+    "gnn_tam": {
+      "macro_f1": {
+        "Clean": {
+          "mean": 0.45933975319708276,
+          "std_ddof1": 0.0633481692238138,
+          "seeds": [
+            0.519225494494638,
+            0.41325291278910176,
+            0.4837122726187764,
+            0.373100804328648,
+            0.5074072817542495
+          ]
+        },
+        "Noise": {
+          "mean": 0.3460610903847222,
+          "std_ddof1": 0.05601448535449597,
+          "seeds": [
+            0.3943268718569657,
+            0.2895921347280034,
+            0.36933852588037075,
+            0.2820584570583168,
+            0.39498946239995436
+          ]
+        },
+        "Missing": {
+          "mean": 0.4451188182432933,
+          "std_ddof1": 0.06620449118462891,
+          "seeds": [
+            0.5061575803628526,
+            0.38762269526164334,
+            0.47477644861649443,
+            0.3611766461488861,
+            0.49586072082658994
+          ]
+        },
+        "Drift": {
+          "mean": 0.42513287730064436,
+          "std_ddof1": 0.056051617979130525,
+          "seeds": [
+            0.4483252896336603,
+            0.37691440689845523,
+            0.4612205665882048,
+            0.3550237159637967,
+            0.48418040741910484
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.4575660794310572,
+          "std_ddof1": 0.06475931610885782,
+          "seeds": [
+            0.5173045927715476,
+            0.40819418866016804,
+            0.4844818968245796,
+            0.3705532603517709,
+            0.5072964585472199
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 0.42379953672060205,
+          "std_ddof1": 0.061338593420296336,
+          "seeds": [
+            0.4744543829975758,
+            0.36998922416198265,
+            0.4529187773052288,
+            0.3459977451343313,
+            0.4756375540038918
+          ]
+        }
+      },
+      "accuracy": {
+        "Clean": {
+          "mean": 0.4345,
+          "std_ddof1": 0.051532756572882844,
+          "seeds": [
+            0.468,
+            0.3995,
+            0.4385,
+            0.369,
+            0.4975
+          ]
+        },
+        "Noise": {
+          "mean": 0.340075,
+          "std_ddof1": 0.04943845605902352,
+          "seeds": [
+            0.367875,
+            0.294625,
+            0.354375,
+            0.28375,
+            0.39975
+          ]
+        },
+        "Missing": {
+          "mean": 0.4223875,
+          "std_ddof1": 0.053823975257314464,
+          "seeds": [
+            0.45587500000000003,
+            0.3805,
+            0.431,
+            0.3565625,
+            0.488
+          ]
+        },
+        "Drift": {
+          "mean": 0.412325,
+          "std_ddof1": 0.04947265658927161,
+          "seeds": [
+            0.423,
+            0.3735,
+            0.42475,
+            0.357375,
+            0.483
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.432725,
+          "std_ddof1": 0.05282757920821284,
+          "seeds": [
+            0.46625000000000005,
+            0.39425,
+            0.44025000000000003,
+            0.36624999999999996,
+            0.496625
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 0.40598,
+          "std_ddof1": 0.05160219350957862,
+          "seeds": [
+            0.433775,
+            0.364675,
+            0.416275,
+            0.3441,
+            0.47107499999999997
+          ]
+        }
+      },
+      "far": {
+        "Clean": {
+          "mean": 0.9020408163265307,
+          "std_ddof1": 0.1488965553394733,
+          "seeds": [
+            0.9941690962099126,
+            0.892128279883382,
+            0.9766763848396501,
+            1.0,
+            0.6472303206997084
+          ]
+        },
+        "Noise": {
+          "mean": 0.9434402332361516,
+          "std_ddof1": 0.08468402917404702,
+          "seeds": [
+            0.9956268221574345,
+            0.9467930029154519,
+            0.9781341107871719,
+            1.0,
+            0.7966472303206997
+          ]
+        },
+        "Missing": {
+          "mean": 0.9029883381924199,
+          "std_ddof1": 0.15030874954195744,
+          "seeds": [
+            0.995991253644315,
+            0.8983236151603498,
+            0.9763119533527697,
+            1.0,
+            0.6443148688046647
+          ]
+        },
+        "Drift": {
+          "mean": 0.9138483965014578,
+          "std_ddof1": 0.1338951238454219,
+          "seeds": [
+            0.9956268221574345,
+            0.9147230320699709,
+            0.9766763848396501,
+            1.0,
+            0.6822157434402333
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.9056851311953352,
+          "std_ddof1": 0.14651559916082943,
+          "seeds": [
+            0.9970845481049563,
+            0.8972303206997084,
+            0.9795918367346939,
+            1.0,
+            0.6545189504373178
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 0.9137900874635568,
+          "std_ddof1": 0.13311099792701883,
+          "seeds": [
+            0.996064139941691,
+            0.9110787172011662,
+            0.9774052478134111,
+            1.0,
+            0.684402332361516
+          ]
+        }
+      },
+      "ece": {
+        "Clean": {
+          "mean": 0.08362387964352966,
+          "std_ddof1": 0.019818699706976483,
+          "seeds": [
+            0.08197315149754286,
+            0.07707311396673322,
+            0.10685797591507436,
+            0.0969962499924004,
+            0.055218906845897434
+          ]
+        },
+        "Noise": {
+          "mean": 0.20309217020757497,
+          "std_ddof1": 0.024745390817751792,
+          "seeds": [
+            0.21298120507597923,
+            0.16794789759535342,
+            0.2360140949226916,
+            0.20052025197073817,
+            0.1979974014731124
+          ]
+        },
+        "Missing": {
+          "mean": 0.07819367050472646,
+          "std_ddof1": 0.01973694025997263,
+          "seeds": [
+            0.07721221581613644,
+            0.06672410752484575,
+            0.10349412050843237,
+            0.09051737279025837,
+            0.053020535883959385
+          ]
+        },
+        "Drift": {
+          "mean": 0.09182871874626726,
+          "std_ddof1": 0.02120352964288569,
+          "seeds": [
+            0.11023709684610367,
+            0.07552154099941254,
+            0.11356306355819107,
+            0.09469468547217548,
+            0.06512720685545355
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.08363158205710351,
+          "std_ddof1": 0.018703376693179955,
+          "seeds": [
+            0.0834662735518068,
+            0.08053699427191167,
+            0.09935033926926554,
+            0.10047779310867191,
+            0.05432651008386165
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 0.10698796240407973,
+          "std_ddof1": 0.01883898446455732,
+          "seeds": [
+            0.11222180142123252,
+            0.09149092958327383,
+            0.1311831477534026,
+            0.11534549522642046,
+            0.08469843803606927
+          ]
+        }
+      },
+      "nll": {
+        "Clean": {
+          "mean": 1.7105049691115757,
+          "std_ddof1": 0.24870821480714028,
+          "seeds": [
+            1.573805467283279,
+            1.6608631790318913,
+            1.719071743042081,
+            2.1237352287116726,
+            1.4750492274889542
+          ]
+        },
+        "Noise": {
+          "mean": 3.1587312038147806,
+          "std_ddof1": 0.32444955841082046,
+          "seeds": [
+            3.116401232915034,
+            3.052185839525658,
+            2.9031152846529915,
+            3.7220725504136576,
+            2.9998811115665607
+          ]
+        },
+        "Missing": {
+          "mean": 1.7563238702674537,
+          "std_ddof1": 0.24461491191479964,
+          "seeds": [
+            1.6045723635028426,
+            1.7515215187650113,
+            1.7440752865372127,
+            2.1584490895126422,
+            1.5230010930195599
+          ]
+        },
+        "Drift": {
+          "mean": 1.960632026140359,
+          "std_ddof1": 0.2870407141627504,
+          "seeds": [
+            2.158315136139814,
+            1.8796208858226402,
+            1.786225716640453,
+            2.3443540126456934,
+            1.6346443794531935
+          ]
+        },
+        "Time Shift": {
+          "mean": 1.7156849669965588,
+          "std_ddof1": 0.24998180671810386,
+          "seeds": [
+            1.5795554027136574,
+            1.6645863889165387,
+            1.7327769544618594,
+            2.1279043856999555,
+            1.4736017031907829
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 2.069539187497321,
+          "std_ddof1": 0.2537571171491761,
+          "seeds": [
+            2.0126832997548383,
+            2.0198872303589717,
+            1.982053705765946,
+            2.502245825556918,
+            1.8308258760499314
+          ]
+        }
+      }
+    },
+    "lgf_mltg": {
+      "macro_f1": {
+        "Clean": {
+          "mean": 0.7566806708565758,
+          "std_ddof1": 0.01126582611832906,
+          "seeds": [
+            0.7415267200900537,
+            0.7674292332571226,
+            0.7519339818351924,
+            0.7682599308834436,
+            0.7542534882170662
+          ]
+        },
+        "Noise": {
+          "mean": 0.7129918128378924,
+          "std_ddof1": 0.014236426074121995,
+          "seeds": [
+            0.6928136360884394,
+            0.7284639899959046,
+            0.7109915606264126,
+            0.724641573930292,
+            0.7080483035484135
+          ]
+        },
+        "Missing": {
+          "mean": 0.7550493155693185,
+          "std_ddof1": 0.013151907552083498,
+          "seeds": [
+            0.7375415438975645,
+            0.7658519663378751,
+            0.7501722550471208,
+            0.7702694087179573,
+            0.7514114038460747
+          ]
+        },
+        "Drift": {
+          "mean": 0.705876553968498,
+          "std_ddof1": 0.012390943809057694,
+          "seeds": [
+            0.6884063093938109,
+            0.7201538811203937,
+            0.7021735400357454,
+            0.715138347602054,
+            0.7035106916904861
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.7541010924686967,
+          "std_ddof1": 0.011792633008143786,
+          "seeds": [
+            0.7372021334703656,
+            0.7649116529298398,
+            0.7490271668086163,
+            0.7654171598848256,
+            0.7539473492498364
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 0.7366136180827448,
+          "std_ddof1": 0.01282656438253902,
+          "seeds": [
+            0.7187010333495489,
+            0.7490466913443776,
+            0.7325073555130032,
+            0.7491471797706173,
+            0.7336658304361771
+          ]
+        }
+      },
+      "accuracy": {
+        "Clean": {
+          "mean": 0.6909,
+          "std_ddof1": 0.021556321578599626,
+          "seeds": [
+            0.6655,
+            0.694,
+            0.6805,
+            0.724,
+            0.6905
+          ]
+        },
+        "Noise": {
+          "mean": 0.6582250000000001,
+          "std_ddof1": 0.02102647141105706,
+          "seeds": [
+            0.62875,
+            0.668,
+            0.65225,
+            0.685875,
+            0.65625
+          ]
+        },
+        "Missing": {
+          "mean": 0.6902,
+          "std_ddof1": 0.02391478197423089,
+          "seeds": [
+            0.6612500000000001,
+            0.695125,
+            0.67925,
+            0.7263125,
+            0.6890625
+          ]
+        },
+        "Drift": {
+          "mean": 0.65365,
+          "std_ddof1": 0.020135944229163944,
+          "seeds": [
+            0.625875,
+            0.662,
+            0.647625,
+            0.680875,
+            0.651875
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.689525,
+          "std_ddof1": 0.023846088515729374,
+          "seeds": [
+            0.659375,
+            0.695125,
+            0.67825,
+            0.7242500000000001,
+            0.690625
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 0.6763600000000001,
+          "std_ddof1": 0.0224703665969205,
+          "seeds": [
+            0.6473,
+            0.683075,
+            0.6673250000000001,
+            0.708725,
+            0.6753750000000001
+          ]
+        }
+      },
+      "far": {
+        "Clean": {
+          "mean": 0.797667638483965,
+          "std_ddof1": 0.11173447992539694,
+          "seeds": [
+            0.892128279883382,
+            0.8221574344023324,
+            0.8746355685131195,
+            0.6122448979591837,
+            0.7871720116618076
+          ]
+        },
+        "Noise": {
+          "mean": 0.8454810495626822,
+          "std_ddof1": 0.08005059269857437,
+          "seeds": [
+            0.9314868804664723,
+            0.8396501457725948,
+            0.8994169096209913,
+            0.7223032069970845,
+            0.8345481049562682
+          ]
+        },
+        "Missing": {
+          "mean": 0.7909620991253644,
+          "std_ddof1": 0.11240587780408758,
+          "seeds": [
+            0.8848396501457726,
+            0.8032069970845481,
+            0.8786443148688046,
+            0.6071428571428572,
+            0.7809766763848396
+          ]
+        },
+        "Drift": {
+          "mean": 0.8399416909620991,
+          "std_ddof1": 0.08366794559229673,
+          "seeds": [
+            0.934402332361516,
+            0.8279883381924198,
+            0.8870262390670554,
+            0.7106413994169096,
+            0.8396501457725948
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.8001457725947522,
+          "std_ddof1": 0.11602367650767272,
+          "seeds": [
+            0.9016034985422741,
+            0.8199708454810496,
+            0.8841107871720117,
+            0.6107871720116618,
+            0.7842565597667639
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 0.8134985422740525,
+          "std_ddof1": 0.1004301558419216,
+          "seeds": [
+            0.9074344023323615,
+            0.818804664723032,
+            0.8855685131195336,
+            0.6516034985422741,
+            0.8040816326530612
+          ]
+        }
+      },
+      "ece": {
+        "Clean": {
+          "mean": 0.06668413279205562,
+          "std_ddof1": 0.025833185827481668,
+          "seeds": [
+            0.07511569080501797,
+            0.10171240034699441,
+            0.05922191905975347,
+            0.030413154058158358,
+            0.06695749969035389
+          ]
+        },
+        "Noise": {
+          "mean": 0.12267660032957793,
+          "std_ddof1": 0.022296201942308882,
+          "seeds": [
+            0.13765171877853571,
+            0.14535486453399066,
+            0.11040661647170782,
+            0.09027178761549294,
+            0.1296980142481625
+          ]
+        },
+        "Missing": {
+          "mean": 0.06791920207180083,
+          "std_ddof1": 0.026830687934368627,
+          "seeds": [
+            0.08153215641900899,
+            0.10177150790300221,
+            0.05882157902419566,
+            0.02963764032348988,
+            0.06783312668930738
+          ]
+        },
+        "Drift": {
+          "mean": 0.1293474759083241,
+          "std_ddof1": 0.023288128981069373,
+          "seeds": [
+            0.14290704905614254,
+            0.15385821790061888,
+            0.11428235341794787,
+            0.09671277191862465,
+            0.1389769872482866
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.06952430897951126,
+          "std_ddof1": 0.026604593691486513,
+          "seeds": [
+            0.08287083443440496,
+            0.10435332460142671,
+            0.06108072056621316,
+            0.032637472879141566,
+            0.06667919241636991
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 0.09147735787220299,
+          "std_ddof1": 0.02492994542225802,
+          "seeds": [
+            0.10529878302142023,
+            0.12142188456840813,
+            0.08068256970085204,
+            0.05577946261204778,
+            0.09420408945828676
+          ]
+        }
+      },
+      "nll": {
+        "Clean": {
+          "mean": 0.87647605206331,
+          "std_ddof1": 0.062006485805473674,
+          "seeds": [
+            0.8989231848691577,
+            0.9521741874508586,
+            0.8524118740899739,
+            0.7854816051954187,
+            0.8933894087111413
+          ]
+        },
+        "Noise": {
+          "mean": 1.5981471894670716,
+          "std_ddof1": 0.15227324131030545,
+          "seeds": [
+            1.799620042491145,
+            1.6115647038142746,
+            1.459566910122082,
+            1.4378014926014213,
+            1.6821827983064346
+          ]
+        },
+        "Missing": {
+          "mean": 0.8855826031882402,
+          "std_ddof1": 0.06309944472359404,
+          "seeds": [
+            0.9151600722030397,
+            0.9580135194735504,
+            0.8607846549412332,
+            0.7912574090774078,
+            0.9026973602459701
+          ]
+        },
+        "Drift": {
+          "mean": 1.6775075447870809,
+          "std_ddof1": 0.1923876222526038,
+          "seeds": [
+            1.8676296967844142,
+            1.7180002939118404,
+            1.4385872547202387,
+            1.5186441378708524,
+            1.8446763406480589
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.8874965710916553,
+          "std_ddof1": 0.06325051897823003,
+          "seeds": [
+            0.9207387636779067,
+            0.9620387889989338,
+            0.8572431499719142,
+            0.7966727901311211,
+            0.9007893626784005
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 1.1868633023444577,
+          "std_ddof1": 0.09827397059068185,
+          "seeds": [
+            1.283661729471909,
+            1.24152616513443,
+            1.0953933249393404,
+            1.0671266477516421,
+            1.2466086444249669
+          ]
+        }
+      }
+    },
+    "qc_full": {
+      "macro_f1": {
+        "Clean": {
+          "mean": 0.7542089275998071,
+          "std_ddof1": 0.02760083433697122,
+          "seeds": [
+            0.7286070312771903,
+            0.7584438761648415,
+            0.7927437518194174,
+            0.7648802700857967,
+            0.7263697086517895
+          ]
+        },
+        "Noise": {
+          "mean": 0.6181817744078192,
+          "std_ddof1": 0.01813568043572085,
+          "seeds": [
+            0.6131698427785816,
+            0.627424882193745,
+            0.6319972613773854,
+            0.6297903164152798,
+            0.5885265692741041
+          ]
+        },
+        "Missing": {
+          "mean": 0.7539874473362449,
+          "std_ddof1": 0.026953972647339095,
+          "seeds": [
+            0.72807279969391,
+            0.7580728253441069,
+            0.7917083216885081,
+            0.764326493593732,
+            0.7277567963609672
+          ]
+        },
+        "Drift": {
+          "mean": 0.6989536324327692,
+          "std_ddof1": 0.033103521185781304,
+          "seeds": [
+            0.6610429573000784,
+            0.7045073933440889,
+            0.7504327272524027,
+            0.6958105952437434,
+            0.6829744890235326
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.75515645796014,
+          "std_ddof1": 0.027512538759673626,
+          "seeds": [
+            0.7287997062731527,
+            0.7602038943873374,
+            0.793297379300622,
+            0.7655983167539852,
+            0.7278829930856026
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 0.7160533518946436,
+          "std_ddof1": 0.025442807295692895,
+          "seeds": [
+            0.6918316211479265,
+            0.721656364122677,
+            0.7518288022614853,
+            0.7239704431200944,
+            0.6909795288210347
+          ]
+        }
+      },
+      "accuracy": {
+        "Clean": {
+          "mean": 0.6921,
+          "std_ddof1": 0.020607644212767263,
+          "seeds": [
+            0.6755,
+            0.687,
+            0.7225,
+            0.7025,
+            0.673
+          ]
+        },
+        "Noise": {
+          "mean": 0.5718,
+          "std_ddof1": 0.013464246636927007,
+          "seeds": [
+            0.579875,
+            0.579875,
+            0.57175,
+            0.579,
+            0.5485
+          ]
+        },
+        "Missing": {
+          "mean": 0.6921125,
+          "std_ddof1": 0.0193502563775005,
+          "seeds": [
+            0.675625,
+            0.6871875000000001,
+            0.7206874999999999,
+            0.7019375,
+            0.675125
+          ]
+        },
+        "Drift": {
+          "mean": 0.646075,
+          "std_ddof1": 0.03054346288487932,
+          "seeds": [
+            0.6125,
+            0.647,
+            0.69525,
+            0.6427499999999999,
+            0.632875
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.693825,
+          "std_ddof1": 0.02030540260620312,
+          "seeds": [
+            0.67675,
+            0.68975,
+            0.7235,
+            0.704125,
+            0.675
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 0.659185,
+          "std_ddof1": 0.018257349547510952,
+          "seeds": [
+            0.6440750000000001,
+            0.6582,
+            0.686375,
+            0.6659499999999999,
+            0.641325
+          ]
+        }
+      },
+      "far": {
+        "Clean": {
+          "mean": 0.7895043731778425,
+          "std_ddof1": 0.08920520556624735,
+          "seeds": [
+            0.6793002915451894,
+            0.9067055393586005,
+            0.8454810495626822,
+            0.7784256559766763,
+            0.7376093294460642
+          ]
+        },
+        "Noise": {
+          "mean": 0.8711370262390671,
+          "std_ddof1": 0.051413004294626925,
+          "seeds": [
+            0.8090379008746356,
+            0.9489795918367347,
+            0.8841107871720116,
+            0.8629737609329446,
+            0.8505830903790088
+          ]
+        },
+        "Missing": {
+          "mean": 0.7878279883381925,
+          "std_ddof1": 0.09205462894035964,
+          "seeds": [
+            0.6716472303206997,
+            0.903061224489796,
+            0.8494897959183674,
+            0.7846209912536444,
+            0.7303206997084548
+          ]
+        },
+        "Drift": {
+          "mean": 0.8262390670553936,
+          "std_ddof1": 0.05568675298723601,
+          "seeds": [
+            0.7871720116618075,
+            0.923469387755102,
+            0.7959183673469388,
+            0.8199708454810496,
+            0.80466472303207
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.7839650145772594,
+          "std_ddof1": 0.09120490459662095,
+          "seeds": [
+            0.6690962099125364,
+            0.9067055393586005,
+            0.8323615160349854,
+            0.7791545189504373,
+            0.7325072886297377
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 0.811399416909621,
+          "std_ddof1": 0.07403665093368457,
+          "seeds": [
+            0.7217201166180758,
+            0.9170553935860059,
+            0.8422740524781341,
+            0.8062682215743441,
+            0.7696793002915453
+          ]
+        }
+      },
+      "ece": {
+        "Clean": {
+          "mean": 0.02665489672571421,
+          "std_ddof1": 0.011548058466435095,
+          "seeds": [
+            0.04205008471757169,
+            0.034864962078630934,
+            0.017611797221004994,
+            0.01483466679602865,
+            0.02391297281533478
+          ]
+        },
+        "Noise": {
+          "mean": 0.1865756112549454,
+          "std_ddof1": 0.03942623194157803,
+          "seeds": [
+            0.12351134927012025,
+            0.19342223235033454,
+            0.23243300804495814,
+            0.1960665064994246,
+            0.1874449601098895
+          ]
+        },
+        "Missing": {
+          "mean": 0.028279433617368337,
+          "std_ddof1": 0.010319072900019072,
+          "seeds": [
+            0.04298117443546652,
+            0.03405894797109067,
+            0.02001514885853975,
+            0.018080501784570505,
+            0.026261395037174236
+          ]
+        },
+        "Drift": {
+          "mean": 0.07368202845286577,
+          "std_ddof1": 0.02029596078705681,
+          "seeds": [
+            0.06456302653253078,
+            0.09175579134188591,
+            0.05864415059797465,
+            0.09900863872654736,
+            0.05443853506539016
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.02763613125309348,
+          "std_ddof1": 0.010036306556037733,
+          "seeds": [
+            0.043106654945760964,
+            0.031883874038234374,
+            0.0192782089393586,
+            0.019595260133966792,
+            0.024316658208146685
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 0.06889052763912827,
+          "std_ddof1": 0.005605714508625528,
+          "seeds": [
+            0.06342867592386901,
+            0.07703595873452723,
+            0.07007713305987417,
+            0.07016628178581595,
+            0.06374458869155497
+          ]
+        }
+      },
+      "nll": {
+        "Clean": {
+          "mean": 0.7782086346658534,
+          "std_ddof1": 0.09520553127976011,
+          "seeds": [
+            0.8975179248779772,
+            0.7481534139631336,
+            0.6598039793587279,
+            0.73501798172263,
+            0.8505498734067982
+          ]
+        },
+        "Noise": {
+          "mean": 4.200314466034947,
+          "std_ddof1": 0.8526579966809721,
+          "seeds": [
+            3.026734779192652,
+            3.8068184759004136,
+            5.322572316062303,
+            4.516478726187006,
+            4.328968032832363
+          ]
+        },
+        "Missing": {
+          "mean": 0.7791754519948317,
+          "std_ddof1": 0.09558506260396195,
+          "seeds": [
+            0.8994823136019344,
+            0.7483675332727096,
+            0.6607799172054737,
+            0.7357958187243184,
+            0.8514516771697227
+          ]
+        },
+        "Drift": {
+          "mean": 1.681226298880923,
+          "std_ddof1": 0.20839932907633815,
+          "seeds": [
+            1.7790396244202524,
+            1.655290033331805,
+            1.4439299177680958,
+            1.9801414595163465,
+            1.5477304593681158
+          ]
+        },
+        "Time Shift": {
+          "mean": 0.779634310435787,
+          "std_ddof1": 0.09546243753069238,
+          "seeds": [
+            0.8992307004647673,
+            0.748159144720883,
+            0.6619878680824395,
+            0.7357378591836797,
+            0.8530559797271657
+          ]
+        },
+        "Avg. Robustness": {
+          "mean": 1.6439051958682642,
+          "std_ddof1": 0.11559619423325805,
+          "seeds": [
+            1.500793946256308,
+            1.541400544099704,
+            1.750009987264757,
+            1.7407899364671338,
+            1.686531565253418
+          ]
+        }
+      }
+    }
+  },
+  "p2": {
+    "hgt_id": {
+      "macro_f1": {
+        "Clean": {
+          "mean": 0.7494869223686965,
+          "std_ddof1": 0.029268890054326327,
+          "seeds": [
+            0.7089150407496522,
+            0.7294206580375006,
+            0.7739097894516844,
+            0.7755220301705998,
+            0.7596670934340457
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.7407193812998649,
+          "std_ddof1": 0.028196662318765702,
+          "seeds": [
+            0.7014280821552479,
+            0.7219168696041622,
+            0.7633902204525109,
+            0.7668423479781677,
+            0.7500193863092356
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.7415585398744128,
+          "std_ddof1": 0.030378870079912194,
+          "seeds": [
+            0.6992569998040137,
+            0.719990783158926,
+            0.7669945754162969,
+            0.765842954935885,
+            0.7557073860569423
+          ]
+        }
+      },
+      "accuracy": {
+        "Clean": {
+          "mean": 0.7033,
+          "std_ddof1": 0.04216722661024793,
+          "seeds": [
+            0.644,
+            0.6765,
+            0.718,
+            0.7315,
+            0.7465
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.6982,
+          "std_ddof1": 0.038883801254507015,
+          "seeds": [
+            0.641,
+            0.6775,
+            0.7095,
+            0.7305,
+            0.7325
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.6981,
+          "std_ddof1": 0.04217434054019104,
+          "seeds": [
+            0.6405,
+            0.669,
+            0.7105,
+            0.731,
+            0.7395
+          ]
+        }
+      },
+      "far": {
+        "Clean": {
+          "mean": 0.6553935860058309,
+          "std_ddof1": 0.18284323443267395,
+          "seeds": [
+            0.8454810495626822,
+            0.7376093294460642,
+            0.7026239067055393,
+            0.6326530612244898,
+            0.358600583090379
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.6635568513119534,
+          "std_ddof1": 0.15730747501918654,
+          "seeds": [
+            0.8542274052478134,
+            0.717201166180758,
+            0.7113702623906706,
+            0.6034985422740525,
+            0.4314868804664723
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.6600583090379009,
+          "std_ddof1": 0.17115217399846266,
+          "seeds": [
+            0.8396501457725948,
+            0.749271137026239,
+            0.7230320699708455,
+            0.5889212827988338,
+            0.39941690962099125
+          ]
+        }
+      },
+      "ece": {
+        "Clean": {
+          "mean": 0.03739980178624389,
+          "std_ddof1": 0.024073166064821124,
+          "seeds": [
+            0.03223519161343573,
+            0.014107852794229976,
+            0.025695889256894595,
+            0.03741180527955289,
+            0.07754826998710629
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.03607296127378941,
+          "std_ddof1": 0.02093166810495898,
+          "seeds": [
+            0.026914077050983885,
+            0.017189263716340022,
+            0.02825990575551992,
+            0.036562280483543846,
+            0.07143927936255935
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.03507123410701752,
+          "std_ddof1": 0.023561458374125405,
+          "seeds": [
+            0.027262049868702874,
+            0.013036618165671808,
+            0.022797258958220486,
+            0.03829115235805512,
+            0.0739690911844373
+          ]
+        }
+      },
+      "nll": {
+        "Clean": {
+          "mean": 0.8054389810738868,
+          "std_ddof1": 0.10938433778612604,
+          "seeds": [
+            0.9727981049918019,
+            0.8554987823481347,
+            0.7320261492367811,
+            0.705272553833896,
+            0.7615993149588203
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.8350319273420871,
+          "std_ddof1": 0.11213066624402192,
+          "seeds": [
+            1.0026120626162582,
+            0.8928024379224803,
+            0.7529462851403751,
+            0.7328042598306156,
+            0.7939945912007064
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.829493146543643,
+          "std_ddof1": 0.11266299479005588,
+          "seeds": [
+            1.0016295856260005,
+            0.882131265785069,
+            0.7390339367106805,
+            0.7381807495786621,
+            0.7864901950178034
+          ]
+        }
+      }
+    },
+    "gnn_tam": {
+      "macro_f1": {
+        "Clean": {
+          "mean": 0.5137151898052202,
+          "std_ddof1": 0.05195442898676949,
+          "seeds": [
+            0.5028357169976939,
+            0.6043249345826651,
+            0.5016236877141947,
+            0.48407048868490743,
+            0.47572112104663977
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.5061617446044242,
+          "std_ddof1": 0.049713794490614825,
+          "seeds": [
+            0.49576195097925874,
+            0.5920646474414991,
+            0.4971028433754878,
+            0.4803186970777061,
+            0.46556058414816953
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.5021840507739659,
+          "std_ddof1": 0.04820303227766164,
+          "seeds": [
+            0.490845807709966,
+            0.5859327692144051,
+            0.49330026264692556,
+            0.4756639885132231,
+            0.4651774257853096
+          ]
+        }
+      },
+      "accuracy": {
+        "Clean": {
+          "mean": 0.4743,
+          "std_ddof1": 0.056389937045540295,
+          "seeds": [
+            0.462,
+            0.573,
+            0.4525,
+            0.4535,
+            0.4305
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.47100000000000003,
+          "std_ddof1": 0.05421023888528808,
+          "seeds": [
+            0.457,
+            0.5655,
+            0.4525,
+            0.4535,
+            0.4265
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.4671,
+          "std_ddof1": 0.053410439054551874,
+          "seeds": [
+            0.453,
+            0.5605,
+            0.4485,
+            0.449,
+            0.4245
+          ]
+        }
+      },
+      "far": {
+        "Clean": {
+          "mean": 0.8991253644314869,
+          "std_ddof1": 0.1336123326560287,
+          "seeds": [
+            0.9912536443148688,
+            0.6647230320699709,
+            0.9708454810495627,
+            0.9212827988338192,
+            0.9475218658892128
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.8985422740524781,
+          "std_ddof1": 0.1293094122821393,
+          "seeds": [
+            0.9912536443148688,
+            0.673469387755102,
+            0.967930029154519,
+            0.9096209912536443,
+            0.9504373177842566
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.9049562682215744,
+          "std_ddof1": 0.12328949344961752,
+          "seeds": [
+            0.9970845481049563,
+            0.6909620991253644,
+            0.9708454810495627,
+            0.9154518950437318,
+            0.9504373177842566
+          ]
+        }
+      },
+      "ece": {
+        "Clean": {
+          "mean": 0.08535268303006888,
+          "std_ddof1": 0.01965932835753974,
+          "seeds": [
+            0.08546355080604554,
+            0.05625393164902925,
+            0.095411149084568,
+            0.08034547108784318,
+            0.10928931252285838
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.0808598995499313,
+          "std_ddof1": 0.021722837045537447,
+          "seeds": [
+            0.08599335995689035,
+            0.0476043686568737,
+            0.08927557814121248,
+            0.07505663900822401,
+            0.10636955198645592
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.08239313669353723,
+          "std_ddof1": 0.01769295693834382,
+          "seeds": [
+            0.08576363809406759,
+            0.055711150873452416,
+            0.09125261059030892,
+            0.0764670761078596,
+            0.10277120780199765
+          ]
+        }
+      },
+      "nll": {
+        "Clean": {
+          "mean": 1.5892452743312135,
+          "std_ddof1": 0.18036797683853814,
+          "seeds": [
+            1.5600311375711666,
+            1.2892242229980238,
+            1.668081330458327,
+            1.685295699201446,
+            1.7435939814271038
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 1.622014559597607,
+          "std_ddof1": 0.17691903201259315,
+          "seeds": [
+            1.5848047265067424,
+            1.3333524336104778,
+            1.6967943174783062,
+            1.706479509072623,
+            1.7886418113198856
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 1.6223917412980662,
+          "std_ddof1": 0.17165434294289766,
+          "seeds": [
+            1.5972050591742597,
+            1.3382464117740558,
+            1.6829326550107369,
+            1.7161751266793726,
+            1.7773994538519062
+          ]
+        }
+      }
+    },
+    "lgf_mltg": {
+      "macro_f1": {
+        "Clean": {
+          "mean": 0.7655495674414748,
+          "std_ddof1": 0.013467669916640066,
+          "seeds": [
+            0.7758102061887092,
+            0.7472064435081323,
+            0.7789953787797537,
+            0.7562124873030557,
+            0.7695233214277233
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.7581170796645111,
+          "std_ddof1": 0.018066707719605606,
+          "seeds": [
+            0.7706171428618049,
+            0.7350407850799657,
+            0.7793169654386036,
+            0.7453557361608368,
+            0.7602547687813448
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.7562863255879614,
+          "std_ddof1": 0.017721369124441045,
+          "seeds": [
+            0.7701312360448133,
+            0.7328426303913504,
+            0.7732098480170537,
+            0.7425823482558022,
+            0.7626655652307871
+          ]
+        }
+      },
+      "accuracy": {
+        "Clean": {
+          "mean": 0.7007,
+          "std_ddof1": 0.020568787032783423,
+          "seeds": [
+            0.7095,
+            0.6785,
+            0.729,
+            0.683,
+            0.7035
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.6954,
+          "std_ddof1": 0.0250384704005656,
+          "seeds": [
+            0.7055,
+            0.668,
+            0.7305,
+            0.675,
+            0.698
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.6925,
+          "std_ddof1": 0.023363967984912155,
+          "seeds": [
+            0.704,
+            0.6645,
+            0.7225,
+            0.674,
+            0.6975
+          ]
+        }
+      },
+      "far": {
+        "Clean": {
+          "mean": 0.7720116618075802,
+          "std_ddof1": 0.11412048506948978,
+          "seeds": [
+            0.7551020408163265,
+            0.8163265306122449,
+            0.6034985422740525,
+            0.9183673469387755,
+            0.7667638483965015
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.7825072886297376,
+          "std_ddof1": 0.12125616437753962,
+          "seeds": [
+            0.7667638483965015,
+            0.8425655976676385,
+            0.6005830903790087,
+            0.9300291545189504,
+            0.7725947521865889
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.797667638483965,
+          "std_ddof1": 0.11152508585767239,
+          "seeds": [
+            0.7755102040816326,
+            0.8571428571428571,
+            0.6297376093294461,
+            0.9300291545189504,
+            0.7959183673469388
+          ]
+        }
+      },
+      "ece": {
+        "Clean": {
+          "mean": 0.05617133859544991,
+          "std_ddof1": 0.01912662826629443,
+          "seeds": [
+            0.029884820908308,
+            0.04688581833988426,
+            0.0742104105055332,
+            0.054764346972107865,
+            0.07511129625141623
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.06333908329904078,
+          "std_ddof1": 0.018746987231298216,
+          "seeds": [
+            0.032332425475120566,
+            0.062218590520322296,
+            0.07621608107537027,
+            0.06618077840656039,
+            0.07974754101783035
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.06435417638123038,
+          "std_ddof1": 0.020817799167103534,
+          "seeds": [
+            0.03212463062256578,
+            0.05821570178866391,
+            0.08262070538848638,
+            0.06661398182064297,
+            0.08219586228579284
+          ]
+        }
+      },
+      "nll": {
+        "Clean": {
+          "mean": 0.8490399520223592,
+          "std_ddof1": 0.04175458701697982,
+          "seeds": [
+            0.7826926397448535,
+            0.874918757626136,
+            0.8815151565196268,
+            0.8328435551122592,
+            0.8732296511089205
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.8801555829820521,
+          "std_ddof1": 0.0424850307522437,
+          "seeds": [
+            0.8119183459960531,
+            0.9213654641107538,
+            0.8977735502703004,
+            0.868880986450652,
+            0.9008395680825013
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.8825646138630532,
+          "std_ddof1": 0.04492931604053721,
+          "seeds": [
+            0.805472915833643,
+            0.9139838716234524,
+            0.9080629516235108,
+            0.8805973782937443,
+            0.9047059519409154
+          ]
+        }
+      }
+    },
+    "qc_none": {
+      "macro_f1": {
+        "Clean": {
+          "mean": 0.7665362533637144,
+          "std_ddof1": 0.022081363694046542,
+          "seeds": [
+            0.7420971693192459,
+            0.7858349973326791,
+            0.7730049981998169,
+            0.7875274100578357,
+            0.7442166919089944
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.7589905723373183,
+          "std_ddof1": 0.022982704994767917,
+          "seeds": [
+            0.7350806514721581,
+            0.7795154268450999,
+            0.7672300509676165,
+            0.7793689935744412,
+            0.7337577388272757
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.7613891741037797,
+          "std_ddof1": 0.023125710256994832,
+          "seeds": [
+            0.7306881550359626,
+            0.7864555801179274,
+            0.7685699652290765,
+            0.7766715751382444,
+            0.7445605949976879
+          ]
+        }
+      },
+      "accuracy": {
+        "Clean": {
+          "mean": 0.7001000000000001,
+          "std_ddof1": 0.02568657236767877,
+          "seeds": [
+            0.664,
+            0.726,
+            0.714,
+            0.7135,
+            0.683
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.6948,
+          "std_ddof1": 0.024419766583651036,
+          "seeds": [
+            0.6605,
+            0.7175,
+            0.711,
+            0.707,
+            0.678
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.6960999999999999,
+          "std_ddof1": 0.02645609570590491,
+          "seeds": [
+            0.6555,
+            0.725,
+            0.7105,
+            0.702,
+            0.6875
+          ]
+        }
+      },
+      "far": {
+        "Clean": {
+          "mean": 0.8017492711370262,
+          "std_ddof1": 0.0920332018522717,
+          "seeds": [
+            0.9416909620991254,
+            0.760932944606414,
+            0.6938775510204082,
+            0.8279883381924198,
+            0.7842565597667639
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.8139941690962099,
+          "std_ddof1": 0.09298417790169405,
+          "seeds": [
+            0.9504373177842566,
+            0.793002915451895,
+            0.6938775510204082,
+            0.8396501457725948,
+            0.793002915451895
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.8064139941690962,
+          "std_ddof1": 0.09753918710326202,
+          "seeds": [
+            0.9533527696793003,
+            0.7725947521865889,
+            0.6938775510204082,
+            0.8425655976676385,
+            0.7696793002915452
+          ]
+        }
+      },
+      "ece": {
+        "Clean": {
+          "mean": 0.02657601965516804,
+          "std_ddof1": 0.004197292345549606,
+          "seeds": [
+            0.02383744129538533,
+            0.0335976260602474,
+            0.025656971812248217,
+            0.023001484461128683,
+            0.02678657464683057
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.025772128051519384,
+          "std_ddof1": 0.004399214931596268,
+          "seeds": [
+            0.028913053773343543,
+            0.027686234511435055,
+            0.02280403799563644,
+            0.019585898593068096,
+            0.029871415384113795
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.026608912995457666,
+          "std_ddof1": 0.003827022608496787,
+          "seeds": [
+            0.03038769406080245,
+            0.029824559569358856,
+            0.023260664306581063,
+            0.021947975814342546,
+            0.027623671226203416
+          ]
+        }
+      },
+      "nll": {
+        "Clean": {
+          "mean": 0.7427634698752593,
+          "std_ddof1": 0.045718878668413974,
+          "seeds": [
+            0.8047294078214144,
+            0.7162881477552602,
+            0.7251331518329412,
+            0.6929076561313968,
+            0.7747589858352837
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.7615266774585974,
+          "std_ddof1": 0.04644799223210219,
+          "seeds": [
+            0.824044519067831,
+            0.7237251908540849,
+            0.7537156143031913,
+            0.7137782056314833,
+            0.7923698574363962
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.7567106912223716,
+          "std_ddof1": 0.04954104535986255,
+          "seeds": [
+            0.82733432522233,
+            0.7176008325595692,
+            0.7378288758418945,
+            0.7125550771339394,
+            0.7882343453541248
+          ]
+        }
+      }
+    },
+    "qc_quality": {
+      "macro_f1": {
+        "Clean": {
+          "mean": 0.7626121389721688,
+          "std_ddof1": 0.02282503386868077,
+          "seeds": [
+            0.7514288811258626,
+            0.7932321054549127,
+            0.76648700634917,
+            0.7701207932435313,
+            0.7317919086873678
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.7559992624731803,
+          "std_ddof1": 0.021966149968821184,
+          "seeds": [
+            0.7457467816021515,
+            0.7852471222753289,
+            0.7568747637780706,
+            0.7657018450099924,
+            0.726425799700358
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.7542420637723398,
+          "std_ddof1": 0.02229407063752631,
+          "seeds": [
+            0.7379780745718287,
+            0.788787497552172,
+            0.7576214747807569,
+            0.7553318132307749,
+            0.7314914587261665
+          ]
+        }
+      },
+      "accuracy": {
+        "Clean": {
+          "mean": 0.6929,
+          "std_ddof1": 0.027007869223617028,
+          "seeds": [
+            0.6845,
+            0.7275,
+            0.6875,
+            0.709,
+            0.656
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.6886,
+          "std_ddof1": 0.02611369372570644,
+          "seeds": [
+            0.683,
+            0.7225,
+            0.681,
+            0.7035,
+            0.653
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.6863,
+          "std_ddof1": 0.025232915011944215,
+          "seeds": [
+            0.674,
+            0.7245,
+            0.682,
+            0.694,
+            0.657
+          ]
+        }
+      },
+      "far": {
+        "Clean": {
+          "mean": 0.8268221574344023,
+          "std_ddof1": 0.11386323410216609,
+          "seeds": [
+            0.8017492711370262,
+            0.6938775510204082,
+            0.8746355685131195,
+            0.7696793002915452,
+            0.9941690962099126
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.8390670553935861,
+          "std_ddof1": 0.10565044167791661,
+          "seeds": [
+            0.8104956268221575,
+            0.717201166180758,
+            0.8862973760932945,
+            0.7871720116618076,
+            0.9941690962099126
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.8408163265306122,
+          "std_ddof1": 0.10007689416719372,
+          "seeds": [
+            0.8163265306122449,
+            0.7201166180758017,
+            0.8717201166180758,
+            0.8046647230320699,
+            0.9912536443148688
+          ]
+        }
+      },
+      "ece": {
+        "Clean": {
+          "mean": 0.02935270212292669,
+          "std_ddof1": 0.01882165532282921,
+          "seeds": [
+            0.012543908551335314,
+            0.03670750703662628,
+            0.016872610785067087,
+            0.021825343951582872,
+            0.0588141402900219
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.027907853981852533,
+          "std_ddof1": 0.021260523705334055,
+          "seeds": [
+            0.01231644225865603,
+            0.0320442430078983,
+            0.01649829610437156,
+            0.015295757129788408,
+            0.06338453140854837
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.027692032629251483,
+          "std_ddof1": 0.018008581832962518,
+          "seeds": [
+            0.01960648301988844,
+            0.0361066979020834,
+            0.01562679032236337,
+            0.011804464861750592,
+            0.05531572704017161
+          ]
+        }
+      },
+      "nll": {
+        "Clean": {
+          "mean": 0.768041163368233,
+          "std_ddof1": 0.05212371961481932,
+          "seeds": [
+            0.7770579874742215,
+            0.6950513492678411,
+            0.7841467628137048,
+            0.7469544264252648,
+            0.8369952908601328
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.7833253154275224,
+          "std_ddof1": 0.050495155424668765,
+          "seeds": [
+            0.7939594547234221,
+            0.7091837136005215,
+            0.8041703872357054,
+            0.7643798175556618,
+            0.8449332040223013
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.7852835992253541,
+          "std_ddof1": 0.055418868393981705,
+          "seeds": [
+            0.8063922157295319,
+            0.7004355338005073,
+            0.7995623026254921,
+            0.7699317318117855,
+            0.8500962121594537
+          ]
+        }
+      }
+    },
+    "qc_consistency": {
+      "macro_f1": {
+        "Clean": {
+          "mean": 0.7578047522573281,
+          "std_ddof1": 0.03679884668347192,
+          "seeds": [
+            0.7136085039659216,
+            0.7649422350856148,
+            0.7907520996166629,
+            0.793907405866304,
+            0.7258135167521373
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.7486099179882071,
+          "std_ddof1": 0.04098545875077738,
+          "seeds": [
+            0.6983677886887057,
+            0.7620734499034721,
+            0.7840107478569871,
+            0.7864439574920341,
+            0.7121536459998362
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.7513446428288545,
+          "std_ddof1": 0.04310000248848653,
+          "seeds": [
+            0.690569989861911,
+            0.7639268048057571,
+            0.7893970964576866,
+            0.7886572746847814,
+            0.7241720483341362
+          ]
+        }
+      },
+      "accuracy": {
+        "Clean": {
+          "mean": 0.6988,
+          "std_ddof1": 0.036463337751774724,
+          "seeds": [
+            0.6755,
+            0.687,
+            0.73,
+            0.7435,
+            0.658
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.6925,
+          "std_ddof1": 0.03792097045171711,
+          "seeds": [
+            0.6605,
+            0.6865,
+            0.7265,
+            0.7365,
+            0.6525
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.6937,
+          "std_ddof1": 0.03991960671148955,
+          "seeds": [
+            0.6505,
+            0.688,
+            0.7335,
+            0.736,
+            0.6605
+          ]
+        }
+      },
+      "far": {
+        "Clean": {
+          "mean": 0.7889212827988338,
+          "std_ddof1": 0.1925809909032354,
+          "seeds": [
+            0.6064139941690962,
+            0.9766763848396501,
+            0.7900874635568513,
+            0.5860058309037901,
+            0.9854227405247813
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.797667638483965,
+          "std_ddof1": 0.17320090941978944,
+          "seeds": [
+            0.6705539358600583,
+            0.9737609329446064,
+            0.7696793002915452,
+            0.597667638483965,
+            0.9766763848396501
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.8034985422740525,
+          "std_ddof1": 0.1669793099324461,
+          "seeds": [
+            0.6938775510204082,
+            0.9795918367346939,
+            0.760932944606414,
+            0.60932944606414,
+            0.9737609329446064
+          ]
+        }
+      },
+      "ece": {
+        "Clean": {
+          "mean": 0.04573212350010873,
+          "std_ddof1": 0.023921983793668687,
+          "seeds": [
+            0.08617409837245942,
+            0.04509084741771223,
+            0.023558562062680765,
+            0.03865864899754526,
+            0.035178460650146
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.043103609041869655,
+          "std_ddof1": 0.01733267079532312,
+          "seeds": [
+            0.07121837144345043,
+            0.04729454515129329,
+            0.026811534829437784,
+            0.03496964836865665,
+            0.035223945416510125
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.03980517033934593,
+          "std_ddof1": 0.013108300743953919,
+          "seeds": [
+            0.06017548175901173,
+            0.04339927399158478,
+            0.025348059274256228,
+            0.03667024470120666,
+            0.033432791970670235
+          ]
+        }
+      },
+      "nll": {
+        "Clean": {
+          "mean": 0.794389254981369,
+          "std_ddof1": 0.1300380074149889,
+          "seeds": [
+            0.9763099745560357,
+            0.7184941642269472,
+            0.6978488707881098,
+            0.6911091023414635,
+            0.8881841629942888
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.8180096009987523,
+          "std_ddof1": 0.13582642742977377,
+          "seeds": [
+            1.0089637327779968,
+            0.732610261953205,
+            0.7339214194376183,
+            0.7006519172794994,
+            0.9139006735454422
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.815309753057565,
+          "std_ddof1": 0.14437296846018327,
+          "seeds": [
+            1.0218271739629021,
+            0.7240773850551108,
+            0.7112788334922944,
+            0.7059627124321802,
+            0.9134026603453375
+          ]
+        }
+      }
+    },
+    "input_C": {
+      "macro_f1": {
+        "Clean": {
+          "mean": 0.78044680787742,
+          "std_ddof1": 0.01122190342661616,
+          "seeds": [
+            0.7766037836762423,
+            0.7920938283817593,
+            0.7828924328285848,
+            0.7874627158265094,
+            0.7631812786740042
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.7729378079339284,
+          "std_ddof1": 0.014343479842592507,
+          "seeds": [
+            0.7688945843798726,
+            0.7849769922218461,
+            0.7690279229460069,
+            0.7887555767733293,
+            0.7530339633485872
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.7747861971549591,
+          "std_ddof1": 0.010777103887053968,
+          "seeds": [
+            0.7687623874109988,
+            0.7836129782498775,
+            0.7758773545579525,
+            0.7859084246598356,
+            0.7597698408961313
+          ]
+        }
+      },
+      "accuracy": {
+        "Clean": {
+          "mean": 0.7144,
+          "std_ddof1": 0.017126003620226194,
+          "seeds": [
+            0.707,
+            0.7245,
+            0.7145,
+            0.7355,
+            0.6905
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.7094,
+          "std_ddof1": 0.01803607496103294,
+          "seeds": [
+            0.703,
+            0.718,
+            0.704,
+            0.735,
+            0.687
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.7097,
+          "std_ddof1": 0.014228492541376273,
+          "seeds": [
+            0.7045,
+            0.717,
+            0.707,
+            0.729,
+            0.691
+          ]
+        }
+      },
+      "far": {
+        "Clean": {
+          "mean": 0.7527696793002916,
+          "std_ddof1": 0.09548716958998898,
+          "seeds": [
+            0.8425655976676385,
+            0.7317784256559767,
+            0.7580174927113703,
+            0.6034985422740525,
+            0.8279883381924198
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.760932944606414,
+          "std_ddof1": 0.08912417707074503,
+          "seeds": [
+            0.8396501457725948,
+            0.7667638483965015,
+            0.7667638483965015,
+            0.6122448979591837,
+            0.8192419825072886
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.7673469387755102,
+          "std_ddof1": 0.07201815341191453,
+          "seeds": [
+            0.8163265306122449,
+            0.7667638483965015,
+            0.7900874635568513,
+            0.6443148688046647,
+            0.8192419825072886
+          ]
+        }
+      },
+      "ece": {
+        "Clean": {
+          "mean": 0.027393477667868142,
+          "std_ddof1": 0.006598550231008896,
+          "seeds": [
+            0.020288856506347645,
+            0.03684239367395642,
+            0.030403570599854,
+            0.02706260125339035,
+            0.02236996630579229
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.025149012035131427,
+          "std_ddof1": 0.006436498384889914,
+          "seeds": [
+            0.018677713625133006,
+            0.03502418870478865,
+            0.021142285458743536,
+            0.027695615202188478,
+            0.023205257184803464
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.024851566368341422,
+          "std_ddof1": 0.005729307703218585,
+          "seeds": [
+            0.02449455217272039,
+            0.033898212291300245,
+            0.0240146149173379,
+            0.02390833064913747,
+            0.017942121811211104
+          ]
+        }
+      },
+      "nll": {
+        "Clean": {
+          "mean": 0.714738868166392,
+          "std_ddof1": 0.01990480414648806,
+          "seeds": [
+            0.7075796304382674,
+            0.7038590152886557,
+            0.7364917577156558,
+            0.6912591257512577,
+            0.7345048116381233
+          ]
+        },
+        "Seen Degradation": {
+          "mean": 0.7321978479405963,
+          "std_ddof1": 0.027160365763648872,
+          "seeds": [
+            0.7230995084707809,
+            0.7243591920130407,
+            0.7623935462756676,
+            0.6955115441473301,
+            0.7556254487961621
+          ]
+        },
+        "Unseen Combination": {
+          "mean": 0.7301343479700094,
+          "std_ddof1": 0.022166956832510482,
+          "seeds": [
+            0.7298102918484694,
+            0.7119502994614199,
+            0.7508716047662792,
+            0.7045022996558902,
+            0.7535372441179887
+          ]
+        }
+      }
+    }
+  },
+  "p1_cost": {
+    "cnn": {
+      "parameters": 44501,
+      "mean_training_validation_hours": 0.05919875830739167,
+      "actual_epochs": [
+        20,
+        19,
+        27,
+        24,
+        25
+      ]
+    },
+    "gcn_id": {
+      "parameters": 34501,
+      "mean_training_validation_hours": 0.08222670486848802,
+      "actual_epochs": [
+        30,
+        30,
+        30,
+        30,
+        30
+      ]
+    },
+    "hgt_id": {
+      "parameters": 158907,
+      "mean_training_validation_hours": 0.07069117031316273,
+      "actual_epochs": [
+        30,
+        25,
+        21,
+        21,
+        20
+      ]
+    },
+    "gnn_tam": {
+      "parameters": 1108057,
+      "mean_training_validation_hours": 0.06043760182894767,
+      "actual_epochs": [
+        23,
+        15,
+        27,
+        19,
+        30
+      ]
+    },
+    "lgf_mltg": {
+      "parameters": 327453,
+      "mean_training_validation_hours": 0.06016732379033541,
+      "actual_epochs": [
+        24,
+        28,
+        18,
+        18,
+        22
+      ]
+    },
+    "qc_full": {
+      "parameters": 239532,
+      "mean_training_validation_hours": 2.2248660632925654,
+      "actual_epochs": [
+        14,
+        30,
+        30,
+        30,
+        18
+      ]
+    }
+  },
+  "retained_input_study": "papers/revision_20261120/verified_tables.json"
+}

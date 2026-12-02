@@ -1,6 +1,15 @@
 # 论文版本
 
-最新会议论文版：**[2026-12-01 英文双栏会议稿](conference_20261201/README.md)**，以 11 月 29 日审阅稿为内容和数据依据，完整保留图表、实验结论与局限性。
+最新会议论文版：**[2026-12-02 写作精简稿](conference_20261202/README.md)**。参考《论文写作技巧》重写英文摘要、引言和正文，主文 5 页双栏，补充材料 4 页；内容和数据仍以 11 月 29 日审阅稿为准。
+
+- [精简版 PDF](conference_20261202/manuscript.pdf)
+- [可编辑 Word](conference_20261202/manuscript.docx)
+- [补充材料 PDF](conference_20261202/supplementary.pdf)
+- [独立 LaTeX 源码目录](conference_20261202/latex/README.md)
+- [LaTeX 源码压缩包](conference_20261202/latex_source.zip)
+- [写作结构与修改说明](conference_20261202/写作结构与修改说明.md)
+
+前一版：**[2026-12-01 完整英文双栏会议稿](conference_20261201/README.md)**，保留原有 9 页版本。
 
 - [会议版 PDF](conference_20261201/manuscript.pdf)
 - [可编辑 Word](conference_20261201/manuscript.docx)
