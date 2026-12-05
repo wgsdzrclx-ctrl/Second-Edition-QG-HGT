@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "visual_check": "Main and supplementary PDF pages, including compact input-ablation table and final pages",
+  "documents": {
+    "manuscript": {
+      "standalone_pdf_text_matches": true,
+      "word_preview_tables_match": true,
+      "overfull_boxes": 0,
+      "undefined_references": 0
+    },
+    "supplementary": {
+      "standalone_pdf_text_matches": true,
+      "word_preview_tables_match": true,
+      "overfull_boxes": 0,
+      "undefined_references": 0
+    }
+  }
+}

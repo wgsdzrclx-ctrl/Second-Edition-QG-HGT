@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "new_experiments_run": false,
+  "main_tables_removed": [
+    "IV",
+    "V"
+  ],
+  "excluded_comparator": "LGF-MLTG",
+  "documents": {
+    "manuscript": {
+      "pdf_pages": 4,
+      "tables": 3,
+      "verified_cells": 90,
+      "figures": 1,
+      "editable_display_equations": 6
+    },
+    "supplementary": {
+      "pdf_pages": 3,
+      "tables": 4,
+      "verified_cells": 135,
+      "figures": 2,
+      "editable_display_equations": 0
+    }
+  },
+  "historical_versions_unchanged": true,
+  "robustness_curve_values_verified": 200,
+  "artifacts": {
+    "manuscript.docx": "f9cbad714ba5544e0a17ee47a90a28bd82d1aed2f8da6e27069a2428b929b152",
+    "latex_source.zip": "68cd27a40c82d00a99596732217ea91b4cb9f5f04a065616841542b8e023409c",
+    "manuscript.pdf": "163958643bd7369eb8aa438a5fca28c84669142694c51cc57d8b1eaf82f65c1e",
+    "supplementary.pdf": "47a2b70cc69c1e7e554a6363dc5403f87ac8e9f860c70c5cf6b5c9845f7d27aa",
+    "supplementary.docx": "4ae4e32a4f5e226f901fddb0df0ce25226904fbeb85aac0b9ee95ee8b1dafefe"
+  }
+}
